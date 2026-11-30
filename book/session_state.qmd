@@ -203,5 +203,5 @@ The sample app linked below also uses a concept known as `callbacks`, which is o
 :::
 
 ```{=html}
-<iframe width="100%" height="600" src="https://session-state-callbacks-examples-hsma.streamlit.app/?embed=true" title="Session State example"></iframe>
+<iframe width="100%" height="600" src="https://hsma-session-state.streamlit.app/?embed=true" title="Session state example"></iframe>
 ```
