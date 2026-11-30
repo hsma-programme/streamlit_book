@@ -59,8 +59,7 @@ choropleth = choropleth.add_to(travel_time_map_interactive)
 # Display the map
 ####################################
 # This is the only code we need to add in to display the map in Streamlit!
-# We can pass in use_container_width=True to ensure it uses the maximum available space
-st_folium(travel_time_map_interactive, use_container_width=True)
+st_folium(travel_time_map_interactive)
 
 # Let's display the dataframe too
 st.dataframe(car_travel_time_lookup)

@@ -89,5 +89,4 @@ for i, coordinates in enumerate(geo_df_list):
 # Display the map
 ####################################
 # This is the only code we need to add in to display the map in Streamlit!
-# We can pass in use_container_width=True to ensure it uses the maximum available space
-st_folium(gp_map_tooltip, use_container_width=True)
+st_folium(gp_map_tooltip)

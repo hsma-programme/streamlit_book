@@ -88,22 +88,25 @@ st.plotly_chart(fig)
 
 ## Adjusting the chart width
 
-Many streamlit components have a parameter called `use_container_width`.
+Many streamlit components have a parameter called `width`.
 
 We showed the impact of this parameter on static charts in the previous chapter.
 
-When set to `True` in something like `st.plotly_chart`, it ensures the output is rescaled to use the maximum available width of the screen.
+In something like `st.plotly_chart`, setting `width="stretch"` ensures the output is rescaled to use the maximum available width of the screen.
 
-The parameter is set to `True` by default in newer versions of Streamlit - but you may wish to use 'False' in certain cases.
+The parameter is set to `"stretch"` by default in newer versions of Streamlit, but you may wish to use `"content"` in certain cases. This uses only the width of the chart itself, such as the `width` set in the Plotly figure. You can also pass an integer to set a fixed width in pixels.
+
+<br>
 
 :::{.callout-tip}
 This can become particularly valuable when we start to explore layout options like columns later in the book.
 :::
 
 :::{.callout-note}
-Depending on the width of the app window itself, the impact of this function is sometimes not very obvious; it may become more apparent in your own app compared to the example below.
+This parameter replaces `use_container_width`, which is now deprecated.
 :::
 
+<br>
 
 ```{python}
 #| eval: False
@@ -123,13 +126,13 @@ fig = px.scatter(
        height=400
        )
 
-st.subheader("use_container_width=False")
+st.subheader('width="content"')
 
-st.plotly_chart(fig, use_container_width = False, key="plot_1")
+st.plotly_chart(fig, width="content", key="plot_1")
 
-st.subheader("use_container_width=True")
+st.subheader('width="stretch"')
 
-st.plotly_chart(fig, use_container_width = True, key="plot_2")
+st.plotly_chart(fig, width="stretch", key="plot_2")
 ```
 
 ```{stlite-python}
@@ -148,13 +151,13 @@ title=f"Penguins Dataset - Bill Length (mm) vs Bill Depth (mm), coloured by Sex"
        width=300,
        height=400)
 
-st.subheader("use_container_width=False")
+st.subheader('width="content"')
 
-st.plotly_chart(fig, use_container_width = False, key="plot_1")
+st.plotly_chart(fig, width="content", key="plot_1")
 
-st.subheader("use_container_width=True")
+st.subheader('width="stretch"')
 
-st.plotly_chart(fig, use_container_width = True, key="plot_2")
+st.plotly_chart(fig, width="stretch", key="plot_2")
 ```
 
 <br>

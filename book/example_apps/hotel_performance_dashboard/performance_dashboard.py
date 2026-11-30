@@ -353,7 +353,7 @@ with tab1:
                 )
             )
 
-        st_folium(hotel_map_interactive, use_container_width=True)
+        st_folium(hotel_map_interactive)
 
     with col3:
         st.subheader("Most Recent Reviews")
@@ -494,5 +494,4 @@ with tab3:
         hotel_df.sort_values("reviews.date", ascending=False)[
             ["name", "city", "reviews.date", "reviews.text", "reviews_stars"]
         ],
-        use_container_width=True,
     )

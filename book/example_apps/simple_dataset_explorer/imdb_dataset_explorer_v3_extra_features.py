@@ -41,7 +41,6 @@ with col1:
         data[
             ["Series_Title", "Released_Year", "Certificate", "Runtime", "IMDB_Rating"]
         ],
-        use_container_width=True,
         hide_index=True,
         column_config={
             "Series_Title": "Title",
