@@ -153,10 +153,10 @@ with app_column_2:
 
 Notice that now when we change the parameters in the drop-down select boxes, only half of the app fades out - indicating that only half of the app is updating at a time; each half of the page can now act independently of the other.
 
-[Click here to open the example app if it does not load in the box below](https://penguins-partial-rerun-example.streamlit.app?embed=true)
+[Click here to open the example app if it does not load in the box below](https://hsma-penguin-partial-rerun.streamlit.app?embed=true)
 
 ```{=html}
-<iframe width="100%" height="600" src="https://penguins-partial-rerun-example.streamlit.app?embed=true" title="Partial Rerun Example"></iframe>
+<iframe width="100%" height="600" src="https://hsma-penguin-partial-rerun.streamlit.app?embed=true" title="Partial Rerun Example"></iframe>
 ```
 
 <br>
