@@ -228,7 +228,7 @@ custom_css = """
 </style>
 """
 
-st.markdown(custom_css, unsafe_allow_html=True)
+st.html(custom_css)
 
 tab_a, tab_b = st.tabs(["A Tab", "Another Tab"])
 
@@ -268,7 +268,7 @@ custom_css = """
 </style>
 """
 
-st.markdown(custom_css, unsafe_allow_html=True)
+st.html(custom_css)
 
 tab_a, tab_b = st.tabs(["A Tab", "Another Tab"])
 

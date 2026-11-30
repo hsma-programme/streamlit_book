@@ -117,7 +117,7 @@ def make_wordcloud(text_input, **kwargs):
 
 # Setup styling with CSS
 
-st.markdown(
+st.html(
     """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@200&display=swap');
@@ -144,8 +144,7 @@ h1, h2, h3, h4 {
 }
 
 </style>
-""",
-    unsafe_allow_html=True,
+"""
 )
 
 st.title("L'hotel HSMA - Brand Performance")
@@ -353,7 +352,7 @@ with tab1:
                 )
             )
 
-        st_folium(hotel_map_interactive, use_container_width=True)
+        st_folium(hotel_map_interactive)
 
     with col3:
         st.subheader("Most Recent Reviews")
@@ -494,5 +493,4 @@ with tab3:
         hotel_df.sort_values("reviews.date", ascending=False)[
             ["name", "city", "reviews.date", "reviews.text", "reviews_stars"]
         ],
-        use_container_width=True,
     )

@@ -168,6 +168,12 @@ Pages deployed with stlite do not work on Firefox (as of September 2024)
 Chrome, Edge and Safari are all known to work fine.
 :::
 
+:::{.callout-note}
+### Stlite for desktop
+
+Stlite can also be packaged as a standalone desktop application with [`@stlite/desktop`](https://stlite.net/desktop/), so that people can run your app without a browser or a Python installation. It needs Node.js tooling to build.
+:::
+
 <br>
 
 ### File locations

@@ -175,33 +175,44 @@ Any things you add to your app's sidebar will just appear below the list of page
 
 ## Sidebar styling
 
-### Sidebar Colour
+### Using `config.toml`
 
-The sidebar colour can be updated using Streamlit's [theming](https://docs.streamlit.io/develop/concepts/configuration/theming) feature.
+The sidebar can be themed separately from the main app in `config.toml`, using:
 
-The colour that needs changing is the `secondaryBackgroundColor` in the `config.toml` file.
+- `[theme.sidebar]`, which applies to both light and dark themes
+- `[theme.light.sidebar]`
+- `[theme.dark.sidebar]`
 
-More detail about theming with `config.toml` can be found in a [later chapter](app_colours.qmd).
+These accept most of the same options as the main `[theme]`. We cover themes in more detail in a [later chapter](app_colours.qmd). For the sidebar, some handy options include:
+
+- `backgroundColor`: the background of the sidebar.
+- `textColor`: the text colour in the sidebar.
+- `font`: the font family for text other than code.
+
+<br>
 
 ### Making the sidebar expander more obvious
 
-With custom CSS, we can make the sidebar expander button more obvious.
+In this example, we use custom CSS to make the sidebar expander button more obvious.
 
 ```{python}
 #| eval: false
 import streamlit as st
 
-st.markdown(
+st.html(
   """
 <style>
-    /* Expander */
-    div[data-testid=stExpander] > details > summary > span > div > p
+    /* Button to close the sidebar */
+    [data-testid="stSidebarCollapseButton"] button,
+    /* Button to open the sidebar when collapsed */
+    [data-testid="stExpandSidebarButton"],
+    [data-testid="stSidebarCollapsedControl"] button
     {
-        font-size: 30px;
+        transform: scale(2);
+        transform-origin: top left;
     }
 </style>
-  """,
-  unsafe_allow_html=True
+  """
 )
 
 with st.sidebar:
@@ -212,21 +223,25 @@ st.title("Sidebar Demo!")
 st.write("The button to expand or close the sidebar is bigger in this example")
 ```
 
+**With custom CSS:**
 
 ```{stlite-python}
 import streamlit as st
 
-st.markdown(
+st.html(
   """
 <style>
-    /* Expander */
-    div[data-testid=stExpander] > details > summary > span > div > p
+    /* Button to close the sidebar */
+    [data-testid="stSidebarCollapseButton"] button,
+    /* Button to open the sidebar when collapsed */
+    [data-testid="stExpandSidebarButton"],
+    [data-testid="stSidebarCollapsedControl"] button
     {
-        font-size: 30px;
+        transform: scale(2);
+        transform-origin: top left;
     }
 </style>
-  """,
-  unsafe_allow_html=True
+  """
 )
 
 with st.sidebar:
@@ -237,38 +252,15 @@ st.title("Sidebar Demo!")
 st.write("The button to expand or close the sidebar is bigger in this example")
 ```
 
-### Sidebar font colour and size
+**Without custom CSS:**
 
-If using multipage apps, you may need some futher customisations to make the sidebar look good with the colour changes you make. However, more advanced customisations require using CSS.
+```{stlite-python}
+import streamlit as st
 
-Here is an example where we change the default font colour of the auto-generated navigation items.
+with st.sidebar:
+  st.header("I'm a sidebar")
 
-:::{.callout-warning}
-As the streamlit library evolves, the names of various elements on the page may change, meaning that these may not remain consistent over time.
-:::
+st.title("Sidebar Demo!")
 
-```{python}
-#| eval: false
-# Credit to Amy H in the PenCHORD team for this!
-# https://github.com/kailo-beewell/kailo_beewell_dashboard_package/blob/be249c515d5cfd7d168abf14f03927322b72322b/kailo_beewell_dashboard/css/style.css#L2
-
-st.markdown(
-  """
-<style>
-/* Sidebar font color as default is to set non-selected to more transparent */
-[data-testid=stSidebarNavItems] > li > div > a > span
-{
-    color: #05291F;
-}
-
-/* Sidebar font size */
-    [data-testid=stSidebarNavItems]
-    {
-        font-size: 25px;
-    }
-
-</style>
-  """,
-  unsafe_allow_html=True
-)
+st.write("The button to expand or close the sidebar is normal in this example")
 ```

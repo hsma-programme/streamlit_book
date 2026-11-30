@@ -20,22 +20,36 @@ It doesn’t help with remembering information when leaving or fully reloading t
 
 First, we need to initialise the session state key with a default value if it doesn’t already exist.
 
-:::{.callout-note}
-This can be anything, and doesn't strictly have to be the same type of data as the final value will be - though it's usually good practice to keep it fairly consistent throughout its lifecycle!
-:::
-
-:::{.callout-tip}
-You need to do this on every page of your app where you will do either of the following:
-
-- Update the value
-- Display the value
-
-:::
-
 ```{python}
 #| eval: false
 if 'your_number' not in st.session_state:
     st.session_state.your_number = None
+```
+
+:::{.callout-note}
+This can be anything, and doesn't strictly have to be the same type of data as the final value will be - though it's usually good practice to keep it fairly consistent throughout its lifecycle!
+:::
+
+<br>
+
+### Where to initialise
+
+In a simple app, you need to do this on every page where you will either update the value or display the value.
+
+In a multipage app that uses `st.navigation`, there is a tidier option: initialise all of your keys once in `app.py`. This file runs every time the app reruns, before the selected page runs, so the keys are always available to every page.
+
+```{python}
+#| eval: false
+import streamlit as st
+
+defaults = {
+    "your_number": None,
+    "the_final_answer": None,
+}
+
+for key, value in defaults.items():
+    if key not in st.session_state:
+        st.session_state[key] = value
 ```
 
 <br>
@@ -48,22 +62,14 @@ It can store the input given in a user input widget:
 
 ```{python}
 #| eval: false
-st.session_state.your_number = st.number_input(
+st.number_input(
     "Pick a number between 1 and 100",
-    min_value=1, max_value=100, value=None
-    )
+    min_value=1,
+    max_value=100,
+    value=None,
+    key="your_number"
+)
 ```
-
-:::{.callout-warning collapse="true"}
-### A note about assigning inputs to session state like this
-
-This is the simplest way to assign a user's input to the session state to pass it around between pages or something along those lines.
-
-However - you will need to be mindful of what default value you initialise the input with using the `value` parameter. It will automatically overwrite the session state key as soon as the page containing the input widget is opened.
-
-Later, we cover the concept of `callbacks`; the `on_change` parameter that is available for most streamlit inputs will allow you to use a callback function to update the session state only after the first time the user interacts with the widget, which can be better depending on your app.
-:::
-
 
 Or the result of a calculation (whether that’s a number, a dataframe, a graph, or something else)
 
@@ -85,9 +91,74 @@ st.session_state.the_final_answer = st.session_state.your_number * 42
 
 You can then access the session state key regardless of the page you are using it on!
 
-Just remember - you need to check for whether the key exists in the session state anywhere you are setting or using the key, and set a default value for it if it doesn’t already exist.
+When your app is deployed, a user could open the app on a page that means they are trying to view a stored key before they've had a chance to enter a value. Think about how you could use conditional logic (if/elif/else) to handle this gracefully, or use `st.session_state.get("your_key")`, which returns `None` instead of an error when the key doesn't exist.
 
-When your app is deployed, a user could open the app on a page that means they are trying to view the stored session state key before they’ve had a chance to actually input a value - so think about how you could use conditional logic (if/elif/else) to handle this gracefully.
+<br>
+
+## Keeping widget values when moving between pages
+
+Often you want an input widget to remember what the user chose, even if they leave the page and come back.
+
+If you give a widget a `key`, its value is stored in session state under that key. However, by default Streamlit deletes a widget's information, including its key in session state, when the widget isn't shown on the current page. Moving to another page therefore wipes the value.
+
+To keep it, set the `persist_state` parameter to `"session"`:
+
+```{python}
+#| eval: false
+import streamlit as st
+
+st.number_input(
+    "Pick a number between 1 and 100",
+    min_value=1,
+    max_value=100,
+    value=None,
+    key="your_number", # <1>
+    persist_state="session" # <2>
+)
+```
+
+1. The `key` is the name the value is stored under in session state. Any page can read it with `st.session_state.your_number`.
+2. `persist_state="session"` keeps the value for the whole session, even when the widget isn't on the current page.
+
+There is also `persist_state="page"`, which keeps the value only while the user stays on the same page.
+
+:::{.callout-note}
+`persist_state` needs Streamlit version 1.59 or later.
+:::
+
+::: {.callout-note collapse="true" title="Older versions of Streamlit"}
+
+Before `persist_state` existed, a common workaround was to keep a separate, permanent copy of the value and update it with a callback.
+
+```{python}
+#| eval: false
+import streamlit as st
+
+# In app.py, so it is available on every page
+if "your_number" not in st.session_state:
+    st.session_state.your_number = None
+
+# On the page with the widget
+def update_number(): # <1>
+    st.session_state.your_number = st.session_state.key_your_number
+
+st.number_input(
+    "Pick a number between 1 and 100",
+    min_value=1,
+    max_value=100,
+    value=st.session_state.your_number, # <2>
+    key="key_your_number", # <3>
+    on_change=update_number # <4>
+)
+```
+
+1. A *callback* function copies the widget's current value into a normal session state key.
+2. The widget starts from the stored value, so it looks the same when the user returns.
+3. The widget's own key must be unique, and different from the key it feeds into.
+4. When the user changes the widget, Streamlit calls our function, which saves the new value. This avoids needing to enter a value twice before it sticks.
+
+This approach comes from [a tutorial on the Streamlit forum](https://discuss.streamlit.io/t/mini-tutorial-initializing-widget-values-and-getting-them-to-stick-without-double-presses/31391/6). We cover callbacks in the [callbacks](callbacks.qmd) chapter.
+:::
 
 <br>
 
@@ -95,17 +166,18 @@ When your app is deployed, a user could open the app on a page that means they a
 
 Let's now take a look at a full example across several pages that makes use of session state.
 
-Here, we'll have a numeric input that makes use of session state.
+Here, we'll have a numeric input that uses `persist_state`, and a text input for the user's name that doesn't.
 
-We'll have a text input for the user's name which doesn't make use of session state.
-
-Try comparing the behaviour when moving between the different pages of the app.
+Try comparing the behaviour when moving between the different pages of the app. The number will be remembered when you return to the first page, but the name will be lost.
 
 ### `app.py`
 
 ```{python}
 #| eval: false
 import streamlit as st
+
+if "the_final_answer" not in st.session_state:
+    st.session_state.the_final_answer = None
 
 pg = st.navigation([
         st.Page("page_1.py", title="Start here!"),
@@ -119,20 +191,18 @@ pg.run()
 
 ```{python}
 #| eval: false
-
 import streamlit as st
-
-if 'your_number' not in st.session_state:
-    st.session_state.your_number = None
-if 'the_final_answer' not in st.session_state:
-    st.session_state.the_final_answer = None
 
 st.title("Session State Example")
 
-st.session_state.your_number = st.number_input(
+st.number_input(
     "Pick a number between 1 and 100",
-    min_value=1, max_value=100, value=None
-    )
+    min_value=1,
+    max_value=100,
+    value=None,
+    key="your_number",
+    persist_state="session"
+)
 
 if st.session_state.the_final_answer is None:
     "Enter a number and then go to the next page to calculate the final answer"
@@ -142,7 +212,6 @@ else:
 st.divider()
 
 name_input = st.text_input("Enter Your Name")
-
 ```
 
 
@@ -152,17 +221,14 @@ name_input = st.text_input("Enter Your Name")
 #| eval: false
 import streamlit as st
 
-if 'your_number' not in st.session_state:
-    st.session_state.your_number = None
-if 'the_final_answer' not in st.session_state:
-    st.session_state.the_final_answer = None
+your_number = st.session_state.get("your_number")
 
-if st.session_state.your_number is None:
+if your_number is None:
     st.write("Go back to the previous page and enter a number!")
 else:
-    st.write(f"I remember your number! It's {st.session_state.your_number}")
+    st.write(f"I remember your number! It's {your_number}")
 
-    st.session_state.the_final_answer = st.session_state.your_number * 42
+    st.session_state.the_final_answer = your_number * 42
     st.write("I've calculated the final answer and put it back on the first page...")
 
 st.divider()
@@ -173,8 +239,11 @@ try:
     st.write(name_input)
 except:
     st.write("I don't seem to remember your name...")
-
 ```
+
+:::{.callout-note}
+We don't initialise `your_number` in `app.py` because the widget on the first page creates and owns that key. We use `st.session_state.get()` on the second page in case it is opened before a number has been entered.
+:::
 
 ### Sample app
 

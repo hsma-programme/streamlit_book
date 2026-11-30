@@ -184,46 +184,75 @@ st.image(filename)
 
 ## Adjusting the chart width
 
-Many streamlit components have a parameter called `use_container_width`.
+Many streamlit components have a parameter called `width`.
 
-When set to `True` in something like `st.pyplot`, it ensures the output is rescaled to use the maximum available width of the screen.
+By default, the parameter is set to `"stretch"`, which ensures the output is rescaled to use the maximum available width of the screen.
 
-The parameter is set to `False` by default, which will result in outputs often not optimally using the available space.
+If set to `"content"`, the output uses only the width of its content, which often means the available space isn't used optimally. You can also pass an integer to set a fixed width in pixels.
 
 :::{.callout-tip}
 This can become particularly valuable when we start to explore layout options like columns later in the book.
 :::
 
+:::{.callout-note}
+This parameter replaces `use_container_width`, which is now deprecated. Note the default behaviour has flipped: `use_container_width` defaulted to `False`, whereas `width` defaults to `"stretch"`.
+:::
+
+<br>
+
+### Using `width` with `st.pyplot`
+
+You can set `width` directly on `st.pyplot`:
+
 ```{python}
 #| eval: false
+st.pyplot(fig, width="content")
+st.pyplot(fig, width="stretch")
+```
+
+However, in practice you may often see no difference between the two. By default, `st.pyplot` renders figures as high-quality, high-resolution images (`dpi=200`). Most figures are therefore wider than the page, and `"content"` never goes wider than the page, so it looks the same as `"stretch"`.
+
+<br>
+
+### Illustrating the difference
+
+For illustrative purposes only, we can save the figure ourselves at a lower resolution and display it with `st.image`, which also has a `width` parameter. This makes the image narrow enough for the two settings to look different.
+
+```{python}
+#| eval: false
+import io
 import streamlit as st
 import pandas as pd
-# import matplotlib.pyplot as plt
 from matplotlib import pyplot as plt
 from palmerpenguins import load_penguins
 
 penguins = load_penguins()
 
-fig, ax = plt.subplots(figsize=(15,10))
+fig, ax = plt.subplots(figsize=(6,4)) # <1>
 plt.scatter(x=penguins["body_mass_g"], y=penguins["bill_length_mm"])
 plt.title("Penguin Body Mass (g) versus Bill Length (mm)")
 ax.set_xlabel("Body Mass (g)")
 ax.set_ylabel("Bill Length (mm)")
 
-st.subheader("use_container_width=False") # <1>
+buf = io.BytesIO() # <2>
+fig.savefig(buf, format="png", dpi=80, bbox_inches="tight") # <3>
 
-st.pyplot(fig) # <2>
+st.subheader('width="content"') # <4>
 
-st.subheader("use_container_width=True") # <3>
+st.image(buf, width="content") # <5>
 
-st.pyplot(fig, use_container_width=True) # <4>
+st.subheader('width="stretch"') # <6>
 
+st.image(buf, width="stretch") # <7>
 ```
 
-1. Let's make ourselves a subheader so we can tell the two outputted plots apart
-2. First, we use `st.pyplot` without the `use_container_width` argument specified. If not specified, this defaults to `False`.
-3. Now let's add another subheader.
-4. This time, we pass in the same figure to `st.pyplot`, but this time we specify the `use_container_width` parameter to be `True`.
+1. Create the figure as usual.
+2. Create an in-memory buffer to save the image into.
+3. Save the figure to the buffer as a PNG at a low `dpi`, so it is small (about 480 pixels wide).
+4. Add a subheader so we can tell the two outputs apart.
+5. With `width="content"`, the image is displayed at its natural size.
+6. Add another subheader.
+7. With `width="stretch"`, the same image is scaled up to fill the available width.
 
 Take a look at the impact this has in the live version of the app below.
 
@@ -231,26 +260,28 @@ Take a look at the impact this has in the live version of the app below.
 import micropip
 await micropip.install("setuptools")
 await micropip.install("palmerpenguins")
+import io
 import streamlit as st
 import pandas as pd
-# import matplotlib.pyplot as plt
 from matplotlib import pyplot as plt
 from palmerpenguins import load_penguins
 
+st.set_page_config(layout="wide")
+
 penguins = load_penguins()
 
-fig, ax = plt.subplots(figsize=(15,10))
+fig, ax = plt.subplots(figsize=(6,4))
 plt.scatter(x=penguins["body_mass_g"], y=penguins["bill_length_mm"])
 plt.title("Penguin Body Mass (g) versus Bill Length (mm)")
 ax.set_xlabel("Body Mass (g)")
 ax.set_ylabel("Bill Length (mm)")
 
-st.subheader("use_container_width=False")
+buf = io.BytesIO()
+fig.savefig(buf, format="png", dpi=80, bbox_inches="tight")
 
-st.pyplot(fig)
+st.subheader('width="content"')
+st.image(buf, width="content")
 
-st.subheader("use_container_width=True")
-
-st.pyplot(fig, use_container_width=True)
-
+st.subheader('width="stretch"')
+st.image(buf, width="stretch")
 ```

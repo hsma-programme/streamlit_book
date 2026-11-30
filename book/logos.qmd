@@ -97,7 +97,7 @@ import streamlit as st
 
 st.logo("resources/hsma_logo.png")
 
-st.markdown(
+st.html(
     """
     <style>
         [data-testid="stSidebarHeader"] {
@@ -112,8 +112,7 @@ st.markdown(
             max-width: 100% !important;
         }
     </style>
-    """,
-    unsafe_allow_html=True,
+    """
 )
 ```
 

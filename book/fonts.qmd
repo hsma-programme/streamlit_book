@@ -138,8 +138,10 @@ To load the file into the app, we need to include the following command:
 
 ```{python}
 #| eval: false
+import streamlit as st
+
 with open("style.css") as css:
-    st.markdown(f'<style>{css.read()}</style>', unsafe_allow_html=True)
+    st.html(f'<style>{css.read()}</style>')
 ```
 
 This points towards the css file and wrapss it in some HTML tags that will ensure the css is recognised by the web browser.

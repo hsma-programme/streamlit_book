@@ -75,10 +75,12 @@ book:
     - session_state.qmd
     - callbacks.qmd
     - persisting_data_between_sessions.qmd
+    - authentication.qmd
   - part: Deployment
     chapters:
     - streamlit_community_cloud.qmd
     - stlite_github_pages.qmd
+    - embed_in_quarto.qmd
   - part: Exercises
     chapters:
     - exercise_1_identifying_opportunities.qmd

@@ -47,12 +47,12 @@ with tab1:
             .sort_values('Total', ascending=False)
             )
         st.subheader("Total Medals")
-        st.dataframe(total_medals_all_time, use_container_width=True, hide_index=True)
+        st.dataframe(total_medals_all_time, hide_index=True)
 
     with col1_2:
         st.subheader("Medals per Country Per Year - Highest First")
         st.dataframe(medals_per_country_per_year.sort_values("Total", ascending=False),
-                     use_container_width=True, hide_index=True)
+                     hide_index=True)
 
     rows_to_display = st.slider("Select the number of countries to display",
                                 min_value=3,
@@ -174,7 +174,7 @@ with tab3:
             )
     )
 
-    st_folium(world_map_medals, use_container_width=True)
+    st_folium(world_map_medals)
 
     world_map_medals.save("country_medal_map.html")
 
@@ -260,7 +260,7 @@ with tab6:
     col6_1, col6_2 = st.columns([0.3, 0.7])
 
     with col6_1:
-        st.dataframe(events_by_sport_in_year, hide_index=True, use_container_width=True)
+        st.dataframe(events_by_sport_in_year, hide_index=True)
 
     with col6_2:
         st.plotly_chart(
@@ -289,7 +289,6 @@ with tab6:
         st.dataframe(
             events_in_year,
             hide_index=True,
-            use_container_width=True
         )
 
     athlete_statistics_sport = athlete_statistics[athlete_statistics["Sport"] == selected_sport]
