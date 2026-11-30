@@ -1,6 +1,10 @@
+from pathlib import Path
+
 import pandas as pd
 import plotly.express as px
 import streamlit as st
+
+DATA_PATH = Path(__file__).parent / "athlete_details_eventwise.csv"
 
 st.set_page_config(layout="wide")
 
@@ -24,7 +28,7 @@ st.write(
 #    it *returns* your dataset
 @st.cache_data
 def load_data():
-    return pd.read_csv("datasets/athlete_details_eventwise.csv")
+    return pd.read_csv(DATA_PATH)
 
 
 # 3. Finally, call this function and save the output to a variable with a name of your choosing
