@@ -87,8 +87,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-5537363d5912ba7a5fd516a303c9f4c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-5be68f7e89068b753bd4407cdd331613.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-58299bbc7b07090cd801eac6c67d955b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-9eb97c630ab57915394f90f1e729c8f1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -859,7 +859,7 @@ cookieconsent.run({
 <section id="initialising-session-state-keys" class="level2" data-number="38.1">
 <h2 data-number="38.1" class="anchored" data-anchor-id="initialising-session-state-keys"><span class="header-section-number">38.1</span> Initialising session state keys</h2>
 <p>First, we need to initialise the session state key with a default value if it doesn’t already exist.</p>
-<div id="8347640f" class="cell" data-execution_count="1">
+<div id="10312d91" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="st">'your_number'</span> <span class="kw">not</span> <span class="kw">in</span> st.session_state:</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    st.session_state.your_number <span class="op">=</span> <span class="va">None</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
@@ -881,7 +881,7 @@ Note
 <h3 data-number="38.1.1" class="anchored" data-anchor-id="where-to-initialise"><span class="header-section-number">38.1.1</span> Where to initialise</h3>
 <p>In a simple app, you need to do this on every page where you will either update the value or display the value.</p>
 <p>In a multipage app that uses <code>st.navigation</code>, there is a tidier option: initialise all of your keys once in <code>app.py</code>. This file runs every time the app reruns, before the selected page runs, so the keys are always available to every page.</p>
-<div id="b3ab940d" class="cell" data-execution_count="2">
+<div id="24569027" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>defaults <span class="op">=</span> {</span>
@@ -900,7 +900,7 @@ Note
 <h2 data-number="38.2" class="anchored" data-anchor-id="assigning-to-session-state-keys"><span class="header-section-number">38.2</span> Assigning to session state keys</h2>
 <p>Session state can be used to store a range of things.</p>
 <p>It can store the input given in a user input widget:</p>
-<div id="1f9ec611" class="cell" data-execution_count="3">
+<div id="ad5cf992" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>st.number_input(</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Pick a number between 1 and 100"</span>,</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    min_value<span class="op">=</span><span class="dv">1</span>,</span>
@@ -910,11 +910,11 @@ Note
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Or the result of a calculation (whether that’s a number, a dataframe, a graph, or something else)</p>
-<div id="9b6ff0e4" class="cell" data-execution_count="4">
+<div id="3ab4e6ea" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>st.session_state.the_final_answer <span class="op">=</span> result <span class="op">*</span> <span class="dv">42</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>The thing you’re saving to the state could itself optionally use something stored in the session state!</p>
-<div id="97619416" class="cell" data-execution_count="5">
+<div id="28a01bb4" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>st.session_state.the_final_answer <span class="op">=</span> st.session_state.your_number <span class="op">*</span> <span class="dv">42</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p><br></p>
@@ -930,7 +930,7 @@ Note
 <p>Often you want an input widget to remember what the user chose, even if they leave the page and come back.</p>
 <p>If you give a widget a <code>key</code>, its value is stored in session state under that key. However, by default Streamlit deletes a widget’s information, including its key in session state, when the widget isn’t shown on the current page. Moving to another page therefore wipes the value.</p>
 <p>To keep it, set the <code>persist_state</code> parameter to <code>"session"</code>:</p>
-<div id="c8afb190" class="cell" data-execution_count="6">
+<div id="378927cf" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="annotated-cell-6"><pre class="sourceCode python code-annotation-code code-with-copy code-annotated"><code class="sourceCode python"><span id="annotated-cell-6-1"><a href="#annotated-cell-6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="annotated-cell-6-2"><a href="#annotated-cell-6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="annotated-cell-6-3"><a href="#annotated-cell-6-3" aria-hidden="true" tabindex="-1"></a>st.number_input(</span>
@@ -981,7 +981,7 @@ Note
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Before <code>persist_state</code> existed, a common workaround was to keep a separate, permanent copy of the value and update it with a callback.</p>
-<div id="9d1a06cb" class="cell" data-execution_count="7">
+<div id="5e8e3173" class="cell" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="annotated-cell-10"><pre class="sourceCode python code-annotation-code code-with-copy code-annotated"><code class="sourceCode python"><span id="annotated-cell-10-1"><a href="#annotated-cell-10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="annotated-cell-10-2"><a href="#annotated-cell-10-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="annotated-cell-10-3"><a href="#annotated-cell-10-3" aria-hidden="true" tabindex="-1"></a><span class="co"># In app.py, so it is available on every page</span></span>
@@ -1034,7 +1034,7 @@ Note
 <p>Try comparing the behaviour when moving between the different pages of the app. The number will be remembered when you return to the first page, but the name will be lost.</p>
 <section id="app.py" class="level3" data-number="38.5.1">
 <h3 data-number="38.5.1" class="anchored" data-anchor-id="app.py"><span class="header-section-number">38.5.1</span> <code>app.py</code></h3>
-<div id="3af1a419" class="cell" data-execution_count="8">
+<div id="9554af35" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="st">"the_final_answer"</span> <span class="kw">not</span> <span class="kw">in</span> st.session_state:</span>
@@ -1052,7 +1052,7 @@ Note
 </section>
 <section id="page_1.py" class="level3" data-number="38.5.2">
 <h3 data-number="38.5.2" class="anchored" data-anchor-id="page_1.py"><span class="header-section-number">38.5.2</span> <code>page_1.py</code></h3>
-<div id="ca192b9a" class="cell" data-execution_count="9">
+<div id="b4c3ef7f" class="cell" data-execution_count="9">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>st.title(<span class="st">"Session State Example"</span>)</span>
@@ -1078,7 +1078,7 @@ Note
 </section>
 <section id="page_2.py" class="level3" data-number="38.5.3">
 <h3 data-number="38.5.3" class="anchored" data-anchor-id="page_2.py"><span class="header-section-number">38.5.3</span> <code>page_2.py</code></h3>
-<div id="69ba3734" class="cell" data-execution_count="10">
+<div id="82de9465" class="cell" data-execution_count="10">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>your_number <span class="op">=</span> st.session_state.get(<span class="st">"your_number"</span>)</span>
