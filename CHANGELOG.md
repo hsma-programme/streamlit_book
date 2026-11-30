@@ -60,6 +60,7 @@ Updated book to align with HSMA-7 and changes to streamlit.
 * Removed brackets from `@fragment()` (#2).
 * Fix `axis_options` bug in `partial_reruns.qmd` (#1).
 * Fix the sidebar expander enlargement custom CSS.
+* Redeployed streamlit community cloud apps from `streamlit_book` (as seemed to all be broken - likely related to prior repository move) (#40).
 
 ## v1.1.0 - 2026-11-25
 
