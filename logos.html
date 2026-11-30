@@ -702,7 +702,7 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./session_state.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">Persisting data across pages and runs with session state</span></span></a>
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">Session state</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -879,7 +879,7 @@ Note
 <p>Relative paths are usually resolved from the folder you run <code>streamlit run</code> in, not from the folder containing your script. If your logo doesn’t appear, check this first.</p>
 </div>
 </div>
-<div id="653cbc87" class="cell" data-execution_count="1">
+<div id="0813876b" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>st.logo(<span class="st">"resources/hsma_logo.png"</span>)</span>
@@ -930,7 +930,7 @@ Note
 </tbody>
 </table>
 <p>The width scales automatically to fit the sidebar.</p>
-<div id="f300563c" class="cell" data-execution_count="2">
+<div id="dd27c675" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>st.logo(<span class="st">"resources/hsma_logo.png"</span>, size<span class="op">=</span><span class="st">"large"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -958,7 +958,7 @@ Tip
 <p>If <code>size="large"</code> still isn’t big enough, it is possible to go further with custom CSS, but this is fragile and may break as Streamlit changes.</p>
 <p><a href="assets/images/2024-09-16-22-27-41.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="assets/images/2024-09-16-22-27-41.png" class="box img-fluid"></a></p>
 <p>The approach requires using some markdown to inject some custom CSS (see the fonts chapter for more details on CSS).</p>
-<div id="2331776b" class="cell" data-execution_count="3">
+<div id="1c420168" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>st.logo(<span class="st">"resources/hsma_logo.png"</span>)</span>
@@ -986,7 +986,7 @@ Tip
 <section id="making-the-logo-a-link" class="level2" data-number="32.4">
 <h2 data-number="32.4" class="anchored" data-anchor-id="making-the-logo-a-link"><span class="header-section-number">32.4</span> Making the logo a link</h2>
 <p>Use the <code>link</code> argument to make the logo clickable. The URL must start with <code>http://</code> or <code>https://</code>.</p>
-<div id="3f39c70f" class="cell" data-execution_count="4">
+<div id="2491442e" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>st.logo(</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"resources/hsma_logo.png"</span>,</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    link<span class="op">=</span><span class="st">"[https://hsma.co.uk](https://hsma.co.uk)"</span></span>
@@ -997,7 +997,7 @@ Tip
 <section id="a-different-logo-when-the-sidebar-is-collapsed" class="level2" data-number="32.5">
 <h2 data-number="32.5" class="anchored" data-anchor-id="a-different-logo-when-the-sidebar-is-collapsed"><span class="header-section-number">32.5</span> A different logo when the sidebar is collapsed</h2>
 <p>When the sidebar is collapsed, Streamlit shows a smaller logo in the header. You can provide a separate, compact image for this with <code>icon_image</code>. This works well with a wide logo in the sidebar and a square icon version for the header.</p>
-<div id="37af2113" class="cell" data-execution_count="5">
+<div id="2c5360c1" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>st.logo(</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"resources/hsma_logo.png"</span>,</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    icon_image<span class="op">=</span><span class="st">"resources/hsma_icon.png"</span>,</span>
