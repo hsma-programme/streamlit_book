@@ -847,7 +847,7 @@ cookieconsent.run({
 <p>We have two separate sets of filters - one that only affects the left visual, and one that affects the right.</p>
 <p>In a standard app, the whole thing would rerun even though only one of the visuals theoretically needs to be updated. Let’s take a look at the app as we would have generally written it.</p>
 <p>A short delay has been added in to make it clearer when the app is updating. What you will notice is that when any item is changed in the dropdown menu, the whole app fades out as all of the plots are recalculated, even though this is unnecessary as the right drop-downs don’t affect the left plot, and vice-versa.</p>
-<div id="04ba9d19" class="cell" data-execution_count="1">
+<div id="81573040" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> palmerpenguins <span class="im">import</span> load_penguins</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> plotly.express <span class="im">as</span> px</span>
@@ -887,7 +887,7 @@ cookieconsent.run({
 <section id="the-partial-rerun-decorator" class="level2" data-number="35.1">
 <h2 data-number="35.1" class="anchored" data-anchor-id="the-partial-rerun-decorator"><span class="header-section-number">35.1</span> The partial rerun decorator</h2>
 <p>Now let’s rewrite this using the fragment code.</p>
-<div id="5983f13d" class="cell" data-execution_count="2">
+<div id="61e60f73" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="annotated-cell-2"><pre class="sourceCode python code-annotation-code code-with-copy code-annotated"><code class="sourceCode python"><span id="annotated-cell-2-1"><a href="#annotated-cell-2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="annotated-cell-2-2"><a href="#annotated-cell-2-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> palmerpenguins <span class="im">import</span> load_penguins</span>
 <span id="annotated-cell-2-3"><a href="#annotated-cell-2-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> plotly.express <span class="im">as</span> px</span>
@@ -965,7 +965,7 @@ cookieconsent.run({
 <h2 data-number="35.2" class="anchored" data-anchor-id="stopping-download-buttons-from-rerunning-the-app"><span class="header-section-number">35.2</span> Stopping download buttons from rerunning the app</h2>
 <p>By default, clicking <code>st.download_button</code> reruns your whole app. This can be annoying - for example, anything the user had opened or revealed after clicking another button may disappear.</p>
 <p>Setting <code>on_click="ignore"</code> makes the download happen without a rerun.</p>
-<div id="30b519ee" class="cell" data-execution_count="3">
+<div id="f189489b" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>st.download_button(</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Download data"</span>,</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  data<span class="op">=</span>df.to_csv(index<span class="op">=</span><span class="va">False</span>),</span>
@@ -1001,7 +1001,7 @@ Note
 <div class="callout-body-container callout-body">
 <p><code>on_click="ignore"</code> needs Streamlit 1.43.0 or newer.</p>
 <p>On older versions, you can use a fragment workaround. Wrap only the download button in a fragment. Clicking it then reruns only that fragment.</p>
-<div id="0e4093c9" class="cell" data-execution_count="4">
+<div id="6f6a218a" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="at">@st.fragment</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> download_section(csv_data):</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    st.download_button(</span>
