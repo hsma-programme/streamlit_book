@@ -87,8 +87,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-58299bbc7b07090cd801eac6c67d955b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-9eb97c630ab57915394f90f1e729c8f1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5537363d5912ba7a5fd516a303c9f4c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-5be68f7e89068b753bd4407cdd331613.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script src="site_libs/quarto-contrib/stlite/iframeResizer.min.js"></script>
 <script src="site_libs/quarto-contrib/stlite/stlite.js"></script>
 <link href="site_libs/quarto-contrib/stlite/style.css" rel="stylesheet">
@@ -891,7 +891,7 @@ cookieconsent.run({
 <h2 data-number="15.1" class="anchored" data-anchor-id="text-input"><span class="header-section-number">15.1</span> Text input</h2>
 <p>Let’s start by having a text input to greet the user.</p>
 <p>Try changing the value in the input box each time, pressing enter when you have finished typing. Notice how the sentence underneath the text box updates.</p>
-<div id="1f322792" class="cell" data-execution_count="1">
+<div id="79fe54dd" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>name <span class="op">=</span> st.text_input(<span class="st">"Enter your name"</span>)</span>
@@ -926,7 +926,7 @@ Tip
 </div>
 <section id="numeric-input" class="level3" data-number="15.2.1">
 <h3 data-number="15.2.1" class="anchored" data-anchor-id="numeric-input"><span class="header-section-number">15.2.1</span> Numeric input</h3>
-<div id="1c2d3c29" class="cell" data-execution_count="2">
+<div id="afaa9574" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>st.subheader(<span class="st">"Numeric Input"</span>)</span>
@@ -946,7 +946,7 @@ Tip
 </section>
 <section id="numeric-slider" class="level3" data-number="15.2.2">
 <h3 data-number="15.2.2" class="anchored" data-anchor-id="numeric-slider"><span class="header-section-number">15.2.2</span> Numeric slider</h3>
-<div id="7b155acd" class="cell" data-execution_count="3">
+<div id="5ce47172" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>st.subheader(<span class="st">"Numeric Slider"</span>)</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>chosen_number_slider <span class="op">=</span> st.slider(</span>
@@ -994,7 +994,7 @@ Tip
 </div>
 <section id="range-slider" class="level3" data-number="15.3.1">
 <h3 data-number="15.3.1" class="anchored" data-anchor-id="range-slider"><span class="header-section-number">15.3.1</span> Range slider</h3>
-<div id="248753c8" class="cell" data-execution_count="4">
+<div id="92f08ae0" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>lower_value, upper_value <span class="op">=</span> st.slider(</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Pick a lower and upper limit"</span>,</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    min_value<span class="op">=</span><span class="dv">0</span>,</span>
@@ -1005,7 +1005,7 @@ Tip
 </section>
 <section id="time-slider" class="level3" data-number="15.3.2">
 <h3 data-number="15.3.2" class="anchored" data-anchor-id="time-slider"><span class="header-section-number">15.3.2</span> Time slider</h3>
-<div id="7b36034f" class="cell" data-execution_count="5">
+<div id="ac5014bf" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>chosen_time <span class="op">=</span> st.slider(</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Select a time:"</span>,</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    time(<span class="dv">11</span>, <span class="dv">30</span>)</span>
@@ -1014,7 +1014,7 @@ Tip
 </section>
 <section id="date-slider" class="level3" data-number="15.3.3">
 <h3 data-number="15.3.3" class="anchored" data-anchor-id="date-slider"><span class="header-section-number">15.3.3</span> Date slider</h3>
-<div id="0a1485a1" class="cell" data-execution_count="6">
+<div id="19eb00ac" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>selected_date <span class="op">=</span> st.slider(</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Select a date"</span>,</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    value<span class="op">=</span>datetime(<span class="dv">2022</span>, <span class="dv">1</span>, <span class="dv">1</span>),</span>
@@ -1024,7 +1024,7 @@ Tip
 </section>
 <section id="date-range-slider" class="level3" data-number="15.3.4">
 <h3 data-number="15.3.4" class="anchored" data-anchor-id="date-range-slider"><span class="header-section-number">15.3.4</span> Date range slider</h3>
-<div id="bb9d2f6d" class="cell" data-execution_count="7">
+<div id="d444cd62" class="cell" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>start_date, end_date <span class="op">=</span> st.slider(</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Select a date"</span>,</span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    value<span class="op">=</span>(datetime(<span class="dv">2022</span>, <span class="dv">1</span>, <span class="dv">1</span>), datetime(<span class="dv">2023</span>, <span class="dv">6</span>, <span class="dv">1</span>)),</span>
@@ -1034,7 +1034,7 @@ Tip
 </section>
 <section id="time-range-slider" class="level3" data-number="15.3.5">
 <h3 data-number="15.3.5" class="anchored" data-anchor-id="time-range-slider"><span class="header-section-number">15.3.5</span> Time range slider</h3>
-<div id="21e24cec" class="cell" data-execution_count="8">
+<div id="229db8ad" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>start_time, end_time <span class="op">=</span> st.slider(</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Select a time:"</span>,</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    value<span class="op">=</span>(time(<span class="dv">11</span>, <span class="dv">30</span>), time(<span class="dv">12</span>, <span class="dv">45</span>))</span>
@@ -1043,7 +1043,7 @@ Tip
 </section>
 <section id="datetime-slider" class="level3" data-number="15.3.6">
 <h3 data-number="15.3.6" class="anchored" data-anchor-id="datetime-slider"><span class="header-section-number">15.3.6</span> Datetime slider</h3>
-<div id="fd350d28" class="cell" data-execution_count="9">
+<div id="bf4e7463" class="cell" data-execution_count="9">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>chosen_datetime <span class="op">=</span> st.slider(</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Select a date and time"</span>,</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    value<span class="op">=</span>datetime(<span class="dv">2022</span>, <span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">12</span>, <span class="dv">0</span>),</span>
@@ -1053,7 +1053,7 @@ Tip
 </section>
 <section id="date-calendar-picker" class="level3" data-number="15.3.7">
 <h3 data-number="15.3.7" class="anchored" data-anchor-id="date-calendar-picker"><span class="header-section-number">15.3.7</span> Date calendar picker</h3>
-<div id="d1c13e35" class="cell" data-execution_count="10">
+<div id="c7dce30a" class="cell" data-execution_count="10">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>selected_date <span class="op">=</span> st.date_input(</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Choose a date on the calendar picker"</span></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1061,7 +1061,7 @@ Tip
 </section>
 <section id="time-calendar-picker" class="level3" data-number="15.3.8">
 <h3 data-number="15.3.8" class="anchored" data-anchor-id="time-calendar-picker"><span class="header-section-number">15.3.8</span> Time calendar picker</h3>
-<div id="1c40837e" class="cell" data-execution_count="11">
+<div id="23eb3410" class="cell" data-execution_count="11">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>selected_time <span class="op">=</span> st.time_input(</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Select a time"</span></span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1093,7 +1093,7 @@ Tip
 </div>
 <section id="long-text" class="level3" data-number="15.4.1">
 <h3 data-number="15.4.1" class="anchored" data-anchor-id="long-text"><span class="header-section-number">15.4.1</span> Long text</h3>
-<div id="cfc4c399" class="cell" data-execution_count="12">
+<div id="4c1cdc2e" class="cell" data-execution_count="12">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>longer_text_input <span class="op">=</span> st.text_area(</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Use this input to enter a larger piece of text"</span></span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1101,7 +1101,7 @@ Tip
 </section>
 <section id="short-text" class="level3" data-number="15.4.2">
 <h3 data-number="15.4.2" class="anchored" data-anchor-id="short-text"><span class="header-section-number">15.4.2</span> Short text</h3>
-<div id="e8d994be" class="cell" data-execution_count="13">
+<div id="2045315b" class="cell" data-execution_count="13">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>shorter_text_input <span class="op">=</span> st.text_input(</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"We saw this before - this is an input for a short bit of text"</span></span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1134,7 +1134,7 @@ Tip
 </div>
 <section id="radio" class="level3" data-number="15.5.1">
 <h3 data-number="15.5.1" class="anchored" data-anchor-id="radio"><span class="header-section-number">15.5.1</span> Radio</h3>
-<div id="b3d25d30" class="cell" data-execution_count="14">
+<div id="d4f276e3" class="cell" data-execution_count="14">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>radio_colour_select <span class="op">=</span> st.radio(</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Which of these colours is your favourite?"</span>,</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    options<span class="op">=</span>[<span class="st">"Green"</span>, <span class="st">"Blue"</span>, <span class="st">"Red"</span>, <span class="st">"Yellow"</span>, <span class="st">"Purple"</span>]</span>
@@ -1143,7 +1143,7 @@ Tip
 </section>
 <section id="selectbox" class="level3" data-number="15.5.2">
 <h3 data-number="15.5.2" class="anchored" data-anchor-id="selectbox"><span class="header-section-number">15.5.2</span> Selectbox</h3>
-<div id="90f44c59" class="cell" data-execution_count="15">
+<div id="7aeb32e6" class="cell" data-execution_count="15">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>selectbox_colour_select <span class="op">=</span> st.selectbox(</span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Which of these colours is your favourite?"</span>,</span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    options<span class="op">=</span>[<span class="st">"Green"</span>, <span class="st">"Blue"</span>, <span class="st">"Red"</span>, <span class="st">"Yellow"</span>, <span class="st">"Purple"</span>]</span>
@@ -1152,7 +1152,7 @@ Tip
 </section>
 <section id="multiselect" class="level3" data-number="15.5.3">
 <h3 data-number="15.5.3" class="anchored" data-anchor-id="multiselect"><span class="header-section-number">15.5.3</span> Multiselect</h3>
-<div id="f6f8ef7a" class="cell" data-execution_count="16">
+<div id="9b8f5efb" class="cell" data-execution_count="16">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>multiselect_colour_select <span class="op">=</span> st.multiselect(</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Which of these colours are your favourite? You can pick more than one!"</span>,</span>
 <span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>    options<span class="op">=</span>[<span class="st">"Green"</span>, <span class="st">"Blue"</span>, <span class="st">"Red"</span>, <span class="st">"Yellow"</span>, <span class="st">"Purple"</span>]</span>
@@ -1161,7 +1161,7 @@ Tip
 </section>
 <section id="select-slider" class="level3" data-number="15.5.4">
 <h3 data-number="15.5.4" class="anchored" data-anchor-id="select-slider"><span class="header-section-number">15.5.4</span> Select slider</h3>
-<div id="60954e67" class="cell" data-execution_count="17">
+<div id="1ac1aa60" class="cell" data-execution_count="17">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>slider_colour_select <span class="op">=</span> st.select_slider(</span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Which of these colours is your favourite?"</span>,</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>    options<span class="op">=</span>[<span class="st">"Green"</span>, <span class="st">"Blue"</span>, <span class="st">"Red"</span>, <span class="st">"Yellow"</span>, <span class="st">"Purple"</span>]</span>
@@ -1194,13 +1194,13 @@ Tip
 </div>
 <section id="checkbox" class="level3" data-number="15.6.1">
 <h3 data-number="15.6.1" class="anchored" data-anchor-id="checkbox"><span class="header-section-number">15.6.1</span> Checkbox</h3>
-<div id="f47cd15e" class="cell" data-execution_count="18">
+<div id="8f83b44e" class="cell" data-execution_count="18">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>checkbox_value <span class="op">=</span> st.checkbox(<span class="st">"Tick or untick me!"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="toggle" class="level3" data-number="15.6.2">
 <h3 data-number="15.6.2" class="anchored" data-anchor-id="toggle"><span class="header-section-number">15.6.2</span> Toggle</h3>
-<div id="c7875d5b" class="cell" data-execution_count="19">
+<div id="862d00d9" class="cell" data-execution_count="19">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>toggle_value <span class="op">=</span> st.toggle(<span class="st">"Tick or untick me!"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>

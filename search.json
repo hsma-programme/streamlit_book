@@ -1354,7 +1354,7 @@
     "href": "custom_page_navigation.html",
     "title": "36  Custom page navigation buttons",
     "section": "",
-    "text": "36.1 Example app using st.switch_page\nThe st.switch_page() function allows for additional custom navigation within an app.\nThis can be useful to help guide users through a particular journey, directing their actions more than if you just let them use the sidebar.\nst.switch_page is generally paired with st.button using the following syntax:\nHere is an example app.\nClick here to load the app in a new page\nIn this app, we have a folder structure like so:\nWe then set up each page as follows…",
+    "text": "36.1 Example app using st.switch_page\nThe st.switch_page() function allows for additional custom navigation within an app.\nThis can be useful to help guide users through a particular journey, directing their actions more than if you just let them use the sidebar.\nst.switch_page is generally paired with st.button using the following syntax:\nHere is an example app.\nClick here to load the app in a new page\nIn this app, we set up each page as follows…",
     "crumbs": [
       "Controlling Application Flow",
       "<span class='chapter-number'>36</span>  <span class='chapter-title'>Custom page navigation buttons</span>"
@@ -1365,7 +1365,7 @@
     "href": "custom_page_navigation.html#example-app-using-st.switch_page",
     "title": "36  Custom page navigation buttons",
     "section": "",
-    "text": "36.1.1 app.py\nThis is unchanged from our original multipage app\n\nimport streamlit as st\n\npg = st.navigation([\n        st.Page(\"home_page.py\", title=\"Welcome!\", icon=\":material/add_circle:\"),\n        st.Page(\"des_page.py\", title=\"Run Simulation\", icon=\":material/laptop:\")\n     ])\n\npg.run()\n\n\n\n\n36.1.2 home_page.py\n\nimport streamlit as st\n\nst.title(\"Clinic Simulation App\")\n\nst.write(\"Welcome to the clinic simulation app!\")\n\nif st.button(\"Click here to head to the simulation page\"):\n    st.switch_page(\"des_page.py\")\n\n\n\n\n36.1.3 des_page.py\n\nimport streamlit as st\nimport simpy\nimport random\nimport pandas as pd\n\nst.title(\"Simple One-Step DES\")\n\nif st.button(\"Click here to return to the homepage\"):\n    st.switch_page(\"home_page.py\")\n\npatient_iat_slider = st.slider(\"What is the average length of time between patients arriving?\",\n                               min_value=1, max_value=30, value=5)\n\n# Remaining code here...",
+    "text": "36.1.1 app.py\n\nimport streamlit as st\n\npg = st.navigation([\n    st.Page(\"home_page.py\", title=\"Welcome!\", icon=\":material/home:\"),\n    st.Page(\"second_page.py\", title=\"Second Page\", icon=\":material/arrow_forward:\"),\n])\n\npg.run()\n\n\n\n\n36.1.2 home_page.py\n\nimport streamlit as st\n\nst.title(\"Home Page\")\nst.write(\"Welcome to the app!\")\n\nif st.button(\"Go to the second page\"):\n    st.switch_page(\"second_page.py\")\n\n\n\n\n36.1.3 second_page.py\n\nimport streamlit as st\n\nst.title(\"Second Page\")\nst.write(\"You've arrived at the second page.\")\n\nif st.button(\"Return to the homepage\"):\n    st.switch_page(\"home_page.py\")",
     "crumbs": [
       "Controlling Application Flow",
       "<span class='chapter-number'>36</span>  <span class='chapter-title'>Custom page navigation buttons</span>"
