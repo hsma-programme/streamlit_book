@@ -720,6 +720,12 @@ cookieconsent.run({
  <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">Persisting data between sessions</span></span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./authentication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">User authentication</span></span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -731,13 +737,19 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./streamlit_community_cloud.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">Deploying to Streamlit Community Cloud</span></span></a>
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">Deploying to Streamlit Community Cloud</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./stlite_github_pages.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">Deploying an app with stlite and GitHub Pages</span></span></a>
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">Deploying an app with stlite and GitHub Pages</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./embed_in_quarto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Embedding apps in Quarto</span></span></a>
   </div>
 </li>
       </ul>
@@ -751,31 +763,31 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_1_identifying_opportunities.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">Exercise 1: Into the future</span></span></a>
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Exercise 1: Into the future</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_2a_simple_calculator.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Exercise 2a: Hello streamlit!</span></span></a>
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Exercise 2a: Hello streamlit!</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_2b_wordcloud_app.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Exercise 2b: Wordcloudy with a chance of meatballs</span></span></a>
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Exercise 2b: Wordcloudy with a chance of meatballs</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_3_dashboard.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Exercise 3: Double dash!!(boards)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Exercise 3: Double dash!!(boards)</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_4_deployment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Exercise 4: Take me to the clouds above</span></span></a>
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">Exercise 4: Take me to the clouds above</span></span></a>
   </div>
 </li>
       </ul>
@@ -789,7 +801,7 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./cheat_sheet.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Streamlit cheatsheet</span></span></a>
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">Streamlit cheatsheet</span></span></a>
   </div>
 </li>
       </ul>
@@ -855,7 +867,7 @@ Warning
 <p>Let’s load in the penguins dataset.</p>
 <p>Notice that we have now saved the output of <code>st.dataframe</code> to a variable, and also added the parameter <code>on_select="rerun"</code>.</p>
 <p>Before we start filtering by what is returned, let’s first just see what actually is returned and explore how this updates.</p>
-<div id="dc0e4c6d" class="cell" data-execution_count="1">
+<div id="40b445e4" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> palmerpenguins <span class="im">import</span> load_penguins</span>
@@ -888,7 +900,7 @@ Tip
 </div>
 <p><br></p>
 <p>We can then use the selected row indices to restrict the rows we use for subsequent calculations.</p>
-<div id="7ec17d47" class="cell" data-execution_count="2">
+<div id="fb9ea169" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -903,7 +915,7 @@ Tip
 <span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>row_indices <span class="op">=</span> selected_rows[<span class="st">"selection"</span>][<span class="st">"rows"</span>]</span>
 <span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"You've selected </span><span class="sc">{</span><span class="bu">len</span>(row_indices)<span class="sc">}</span><span class="ss"> penguins"</span>)</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>st.write(<span class="ss">f"You've selected </span><span class="sc">{</span><span class="bu">len</span>(row_indices)<span class="sc">}</span><span class="ss"> penguins"</span>)</span>
 <span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>filtered_df <span class="op">=</span> penguins.iloc[row_indices]</span>
 <span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a></span>
@@ -918,7 +930,7 @@ Tip
 <span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>st.dataframe(filtered_df)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<iframe src="https://share.stlite.net/?embed=true#code=import%20micropip%0Aawait%20micropip.install%28%22setuptools%22%29%0Aawait%20micropip.install%28%22palmerpenguins%22%29%0Aawait%20micropip.install%28%22plotly%22%29%0A%0Aimport%20streamlit%20as%20st%0Aimport%20pandas%20as%20pd%0Aimport%20numpy%20as%20np%0Afrom%20plotly%20import%20express%20as%20px%0Afrom%20palmerpenguins%20import%20load_penguins%0A%0Apenguins%20%3D%20load_penguins%28%29%0A%0Ast.header%28%22Penguin%20Dataset%20Explorer%22%29%0A%0Aselected_rows%20%3D%20st.dataframe%28penguins%2C%20on_select%3D%22rerun%22%29%0A%0Arow_indices%20%3D%20selected_rows%5B%22selection%22%5D%5B%22rows%22%5D%0A%0Aprint%28f%22You%27ve%20selected%20%7Blen%28row_indices%29%7D%20penguins%22%29%0A%0Afiltered_df%20%3D%20penguins.iloc%5Brow_indices%5D%0A%0Ast.write%28f%22Mean%20Weight%3A%20%7Bnp.mean%28filtered_df%5B%27body_mass_g%27%5D%29%7D%22%29%0A%0Ast.plotly_chart%28px.pie%28%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20pd.DataFrame%28filtered_df%5B%27sex%27%5D%29.value_counts%28dropna%3DFalse%29.reset_index%28%29%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20values%3D%27count%27%2C%20names%3D%27sex%27%2C%20title%3D%22Sex%20of%20Selected%20Penguins%22%29%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%29%0A%0Ast.subheader%28%22Your%20Filtered%20Dataframe%22%29%0A%0Ast.dataframe%28filtered_df%29%0A
+<iframe src="https://share.stlite.net/?embed=true#code=import%20micropip%0Aawait%20micropip.install%28%22setuptools%22%29%0Aawait%20micropip.install%28%22palmerpenguins%22%29%0Aawait%20micropip.install%28%22plotly%22%29%0A%0Aimport%20streamlit%20as%20st%0Aimport%20pandas%20as%20pd%0Aimport%20numpy%20as%20np%0Afrom%20plotly%20import%20express%20as%20px%0Afrom%20palmerpenguins%20import%20load_penguins%0A%0Apenguins%20%3D%20load_penguins%28%29%0A%0Ast.header%28%22Penguin%20Dataset%20Explorer%22%29%0A%0Aselected_rows%20%3D%20st.dataframe%28penguins%2C%20on_select%3D%22rerun%22%29%0A%0Arow_indices%20%3D%20selected_rows%5B%22selection%22%5D%5B%22rows%22%5D%0A%0Ast.write%28f%22You%27ve%20selected%20%7Blen%28row_indices%29%7D%20penguins%22%29%0A%0Afiltered_df%20%3D%20penguins.iloc%5Brow_indices%5D%0A%0Ast.write%28f%22Mean%20Weight%3A%20%7Bnp.mean%28filtered_df%5B%27body_mass_g%27%5D%29%7D%22%29%0A%0Ast.plotly_chart%28px.pie%28%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20pd.DataFrame%28filtered_df%5B%27sex%27%5D%29.value_counts%28dropna%3DFalse%29.reset_index%28%29%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20values%3D%27count%27%2C%20names%3D%27sex%27%2C%20title%3D%22Sex%20of%20Selected%20Penguins%22%29%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%29%0A%0Ast.subheader%28%22Your%20Filtered%20Dataframe%22%29%0A%0Ast.dataframe%28filtered_df%29%0A
 " class="stlite"></iframe>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -956,7 +968,7 @@ Note
 <p><a href="assets/images/2024-08-19-14-41-40.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="assets/images/2024-08-19-14-41-40.png" class="box img-fluid"></a></p>
 <p>Let’s start by creating a scatterplot of the penguins dataset.</p>
 <p>Notice that we have now saved the output of <code>st.plotly_chart</code> to a variable, and also added the parameter <code>on_select="rerun"</code>.</p>
-<div id="3ddccaea" class="cell" data-execution_count="3">
+<div id="eb102aaf" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> plotly.express <span class="im">as</span> px</span>
@@ -973,7 +985,7 @@ Note
 <iframe src="https://share.stlite.net/?embed=true#code=import%20micropip%0Aawait%20micropip.install%28%22setuptools%22%29%0Aawait%20micropip.install%28%22palmerpenguins%22%29%0Aawait%20micropip.install%28%22plotly%22%29%0A%0Aimport%20streamlit%20as%20st%0Aimport%20pandas%20as%20pd%0Afrom%20plotly%20import%20express%20as%20px%0Afrom%20palmerpenguins%20import%20load_penguins%0A%0Apenguins%20%3D%20load_penguins%28%29%0A%0Afig%20%3D%20px.scatter%28penguins%2C%20x%3D%22body_mass_g%22%2C%20y%3D%22bill_length_mm%22%2C%20color%3D%22species%22%29%0A%0Aselected_data%20%3D%20st.plotly_chart%28fig%2C%20on_select%3D%22rerun%22%29%0A%0Ast.write%28selected_data%29%0A
 " class="stlite"></iframe>
 <p>Now let’s see how we could use this to update some outputs.</p>
-<div id="b8de7631" class="cell" data-execution_count="4">
+<div id="53971c38" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> plotly <span class="im">import</span> express <span class="im">as</span> px</span>
@@ -1010,7 +1022,6 @@ Warning
 <p>Here, we’ve just chosen a very simple example where there is no colour applied to the points in the graph.</p>
 <p>If the <code>color</code> parameter is passed to <code>px.scatter</code> then the resulting point indices are related to the rows for that colour only - e.g.&nbsp;if we coloured by the species, then a <code>point_index</code> parameter of <code>139</code> wouldn’t relate back to an index of <code>139</code> in the original dataset - it would be point <code>139</code> for that particular species.</p>
 <p>Always explore and test the outputs of your filtering carefully to ensure it’s returning what you think it’s returning!</p>
-<p>As of the time of writing (August 2024), this feature is quite new and there are not many examples of more advanced usage of it.</p>
 </div>
 </div>
 

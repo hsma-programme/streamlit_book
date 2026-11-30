@@ -717,6 +717,12 @@ cookieconsent.run({
  <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">Persisting data between sessions</span></span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./authentication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">User authentication</span></span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -728,13 +734,19 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./streamlit_community_cloud.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">Deploying to Streamlit Community Cloud</span></span></a>
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">Deploying to Streamlit Community Cloud</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./stlite_github_pages.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">Deploying an app with stlite and GitHub Pages</span></span></a>
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">Deploying an app with stlite and GitHub Pages</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./embed_in_quarto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Embedding apps in Quarto</span></span></a>
   </div>
 </li>
       </ul>
@@ -748,31 +760,31 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_1_identifying_opportunities.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">Exercise 1: Into the future</span></span></a>
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Exercise 1: Into the future</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_2a_simple_calculator.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Exercise 2a: Hello streamlit!</span></span></a>
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Exercise 2a: Hello streamlit!</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_2b_wordcloud_app.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Exercise 2b: Wordcloudy with a chance of meatballs</span></span></a>
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Exercise 2b: Wordcloudy with a chance of meatballs</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_3_dashboard.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Exercise 3: Double dash!!(boards)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Exercise 3: Double dash!!(boards)</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_4_deployment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Exercise 4: Take me to the clouds above</span></span></a>
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">Exercise 4: Take me to the clouds above</span></span></a>
   </div>
 </li>
       </ul>
@@ -786,7 +798,7 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./cheat_sheet.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Streamlit cheatsheet</span></span></a>
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">Streamlit cheatsheet</span></span></a>
   </div>
 </li>
       </ul>
@@ -796,8 +808,15 @@ cookieconsent.run({
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#simple-example" id="toc-simple-example" class="nav-link active" data-scroll-target="#simple-example"><span class="header-section-number">19.1</span> Simple example</a></li>
+  <li><a href="#configuring-columns" id="toc-configuring-columns" class="nav-link" data-scroll-target="#configuring-columns"><span class="header-section-number">19.2</span> Configuring columns</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -825,9 +844,12 @@ cookieconsent.run({
 <p><br></p>
 <p>Any pandas dataframe can be turned into an editable dataframe using the <code>st.data_editor()</code> function.</p>
 <p>This displays the dataframe in a very similar manner to <code>st.dataframe()</code> but allows users to also click in and edit individual cells.</p>
+<p><br></p>
+<section id="simple-example" class="level2" data-number="19.1">
+<h2 data-number="19.1" class="anchored" data-anchor-id="simple-example"><span class="header-section-number">19.1</span> Simple example</h2>
 <p>In the example below, try changing the value in the top left cell and see how it updates the values printed out in the app.</p>
 <p>This is possible because we save the output of the <code>st.data_editor()</code> function to a different variable, allowing us to access the updated dataframe and use it just like we would any normal dataframe.</p>
-<div id="3bb963ee" class="cell" data-execution_count="1">
+<div id="91eea764" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> palmerpenguins <span class="im">import</span> load_penguins</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
@@ -856,8 +878,64 @@ Warning
 <p>While you could also save and load to the same .csv file, you may find that having multiple people accessing the web app at once could cause signficant confusion - so if you find yourself needing to edit dataframes that also need to persist afterwards, make sure you consider whether other alternatives may exist.</p>
 </div>
 </div>
+<p><br></p>
+</section>
+<section id="configuring-columns" class="level2" data-number="19.2">
+<h2 data-number="19.2" class="anchored" data-anchor-id="configuring-columns"><span class="header-section-number">19.2</span> Configuring columns</h2>
+<p>By default, <code>st.data_editor()</code> guesses how to display each column from its data type. You can override this with the <code>column_config</code> argument, which takes a dictionary mapping column names to <code>st.column_config</code> objects.</p>
+<p>This lets you give users a time picker, a dropdown of allowed options, a checkbox, a date picker, and so on. It also helps keep the data clean, because users can only pick valid values.</p>
+<p>In the example below:</p>
+<ul>
+<li><code>TextColumn</code> allows free text.</li>
+<li><code>DateColumn</code> gives a date picker.</li>
+<li><code>TimeColumn</code> gives a time picker, with a display format and limits.</li>
+<li><code>SelectboxColumn</code> gives a dropdown with fixed options.</li>
+<li><code>CheckboxColumn</code> gives a tick box.</li>
+<li><code>NumberColumn</code> limits the range of allowed numbers.</li>
+</ul>
+<div id="68a3a315" class="cell" data-execution_count="2">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>appointments_df <span class="op">=</span> pd.DataFrame(</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    {</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>        <span class="st">"name"</span>: [<span class="st">"Alex"</span>, <span class="st">"Sam"</span>, <span class="st">"Priya"</span>],</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>        <span class="st">"date"</span>: [date(<span class="dv">2026</span>, <span class="dv">12</span>, <span class="dv">1</span>), date(<span class="dv">2026</span>, <span class="dv">12</span>, <span class="dv">2</span>), date(<span class="dv">2026</span>, <span class="dv">12</span>, <span class="dv">3</span>)],</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>        <span class="st">"start_time"</span>: [time(<span class="dv">9</span>, <span class="dv">0</span>), time(<span class="dv">13</span>, <span class="dv">30</span>), time(<span class="dv">15</span>, <span class="dv">15</span>)],</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>        <span class="st">"room"</span>: [<span class="st">"Room A"</span>, <span class="st">"Room B"</span>, <span class="st">"Room A"</span>],</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>        <span class="st">"attended"</span>: [<span class="va">False</span>, <span class="va">True</span>, <span class="va">False</span>],</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>        <span class="st">"duration_mins"</span>: [<span class="dv">30</span>, <span class="dv">45</span>, <span class="dv">60</span>],</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>st.write(<span class="st">"Editable dataframe:"</span>)</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>appointments_edited <span class="op">=</span> st.data_editor(</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>    appointments_df,</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>    column_config<span class="op">=</span>{</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>        <span class="st">"name"</span>: st.column_config.TextColumn(<span class="st">"Name"</span>, max_chars<span class="op">=</span><span class="dv">50</span>),</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>        <span class="st">"date"</span>: st.column_config.DateColumn(</span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Date"</span>, min_value<span class="op">=</span>date(<span class="dv">2026</span>, <span class="dv">1</span>, <span class="dv">1</span>), <span class="bu">format</span><span class="op">=</span><span class="st">"DD/MM/YYYY"</span></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>        ),</span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>        <span class="st">"start_time"</span>: st.column_config.TimeColumn(</span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Start time"</span>, min_value<span class="op">=</span>time(<span class="dv">8</span>, <span class="dv">0</span>), max_value<span class="op">=</span>time(<span class="dv">18</span>, <span class="dv">0</span>), <span class="bu">format</span><span class="op">=</span><span class="st">"HH:mm"</span></span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>        ),</span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>        <span class="st">"room"</span>: st.column_config.SelectboxColumn(</span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Room"</span>, options<span class="op">=</span>[<span class="st">"Room A"</span>, <span class="st">"Room B"</span>, <span class="st">"Room C"</span>], required<span class="op">=</span><span class="va">True</span></span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>        ),</span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>        <span class="st">"attended"</span>: st.column_config.CheckboxColumn(<span class="st">"Attended?"</span>),</span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>        <span class="st">"duration_mins"</span>: st.column_config.NumberColumn(</span>
+<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Duration (mins)"</span>, min_value<span class="op">=</span><span class="dv">15</span>, max_value<span class="op">=</span><span class="dv">120</span>, step<span class="op">=</span><span class="dv">15</span></span>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a>        ),</span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a>    },</span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>    hide_index<span class="op">=</span><span class="va">True</span>,</span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a>st.write(<span class="st">"Stored dataframe (`appointments_edited`):"</span>)</span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a>st.write(appointments_edited)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<iframe src="https://share.stlite.net/?embed=true#code=from%20datetime%20import%20date%2C%20time%0Aimport%20pandas%20as%20pd%0Aimport%20streamlit%20as%20st%0A%0Aappointments_df%20%3D%20pd.DataFrame%28%0A%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%22name%22%3A%20%5B%22Alex%22%2C%20%22Sam%22%2C%20%22Priya%22%5D%2C%0A%20%20%20%20%20%20%20%20%22date%22%3A%20%5Bdate%282026%2C%2012%2C%201%29%2C%20date%282026%2C%2012%2C%202%29%2C%20date%282026%2C%2012%2C%203%29%5D%2C%0A%20%20%20%20%20%20%20%20%22start_time%22%3A%20%5Btime%289%2C%200%29%2C%20time%2813%2C%2030%29%2C%20time%2815%2C%2015%29%5D%2C%0A%20%20%20%20%20%20%20%20%22room%22%3A%20%5B%22Room%20A%22%2C%20%22Room%20B%22%2C%20%22Room%20A%22%5D%2C%0A%20%20%20%20%20%20%20%20%22attended%22%3A%20%5BFalse%2C%20True%2C%20False%5D%2C%0A%20%20%20%20%20%20%20%20%22duration_mins%22%3A%20%5B30%2C%2045%2C%2060%5D%2C%0A%20%20%20%20%7D%0A%29%0A%0Ast.write%28%22Editable%20dataframe%3A%22%29%0A%0Aappointments_edited%20%3D%20st.data_editor%28%0A%20%20%20%20appointments_df%2C%0A%20%20%20%20column_config%3D%7B%0A%20%20%20%20%20%20%20%20%22name%22%3A%20st.column_config.TextColumn%28%22Name%22%2C%20max_chars%3D50%29%2C%0A%20%20%20%20%20%20%20%20%22date%22%3A%20st.column_config.DateColumn%28%0A%20%20%20%20%20%20%20%20%20%20%20%20%22Date%22%2C%20min_value%3Ddate%282026%2C%201%2C%201%29%2C%20format%3D%22DD/MM/YYYY%22%0A%20%20%20%20%20%20%20%20%29%2C%0A%20%20%20%20%20%20%20%20%22start_time%22%3A%20st.column_config.TimeColumn%28%0A%20%20%20%20%20%20%20%20%20%20%20%20%22Start%20time%22%2C%20min_value%3Dtime%288%2C%200%29%2C%20max_value%3Dtime%2818%2C%200%29%2C%20format%3D%22HH%3Amm%22%0A%20%20%20%20%20%20%20%20%29%2C%0A%20%20%20%20%20%20%20%20%22room%22%3A%20st.column_config.SelectboxColumn%28%0A%20%20%20%20%20%20%20%20%20%20%20%20%22Room%22%2C%20options%3D%5B%22Room%20A%22%2C%20%22Room%20B%22%2C%20%22Room%20C%22%5D%2C%20required%3DTrue%0A%20%20%20%20%20%20%20%20%29%2C%0A%20%20%20%20%20%20%20%20%22attended%22%3A%20st.column_config.CheckboxColumn%28%22Attended%3F%22%29%2C%0A%20%20%20%20%20%20%20%20%22duration_mins%22%3A%20st.column_config.NumberColumn%28%0A%20%20%20%20%20%20%20%20%20%20%20%20%22Duration%20%28mins%29%22%2C%20min_value%3D15%2C%20max_value%3D120%2C%20step%3D15%0A%20%20%20%20%20%20%20%20%29%2C%0A%20%20%20%20%7D%2C%0A%20%20%20%20hide_index%3DTrue%2C%0A%29%0A%0Ast.write%28%22Stored%20dataframe%20%28%60appointments_edited%60%29%3A%22%29%0Ast.write%28appointments_edited%29
+" class="stlite"></iframe>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

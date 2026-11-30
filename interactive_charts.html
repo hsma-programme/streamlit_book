@@ -717,6 +717,12 @@ cookieconsent.run({
  <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">Persisting data between sessions</span></span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./authentication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">User authentication</span></span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -728,13 +734,19 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./streamlit_community_cloud.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">Deploying to Streamlit Community Cloud</span></span></a>
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">Deploying to Streamlit Community Cloud</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./stlite_github_pages.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">Deploying an app with stlite and GitHub Pages</span></span></a>
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">Deploying an app with stlite and GitHub Pages</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./embed_in_quarto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Embedding apps in Quarto</span></span></a>
   </div>
 </li>
       </ul>
@@ -748,31 +760,31 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_1_identifying_opportunities.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">Exercise 1: Into the future</span></span></a>
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Exercise 1: Into the future</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_2a_simple_calculator.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Exercise 2a: Hello streamlit!</span></span></a>
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Exercise 2a: Hello streamlit!</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_2b_wordcloud_app.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Exercise 2b: Wordcloudy with a chance of meatballs</span></span></a>
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Exercise 2b: Wordcloudy with a chance of meatballs</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_3_dashboard.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Exercise 3: Double dash!!(boards)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Exercise 3: Double dash!!(boards)</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./exercise_4_deployment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Exercise 4: Take me to the clouds above</span></span></a>
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">Exercise 4: Take me to the clouds above</span></span></a>
   </div>
 </li>
       </ul>
@@ -786,7 +798,7 @@ cookieconsent.run({
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./cheat_sheet.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Streamlit cheatsheet</span></span></a>
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">Streamlit cheatsheet</span></span></a>
   </div>
 </li>
       </ul>
@@ -880,7 +892,7 @@ Tip
 </section>
 <section id="displaying-a-plotly-chart" class="level2" data-number="8.2">
 <h2 data-number="8.2" class="anchored" data-anchor-id="displaying-a-plotly-chart"><span class="header-section-number">8.2</span> Displaying a Plotly chart</h2>
-<div id="bedbf507" class="cell" data-execution_count="1">
+<div id="59638143" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="annotated-cell-1"><pre class="sourceCode python code-annotation-code code-with-copy code-annotated"><code class="sourceCode python"><span id="annotated-cell-1-1"><a href="#annotated-cell-1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <a class="code-annotation-anchor" data-target-cell="annotated-cell-1" data-target-annotation="1" onclick="event.preventDefault();">1</a><span id="annotated-cell-1-2" class="code-annotation-target"><a href="#annotated-cell-1-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> palmerpenguins <span class="im">import</span> load_penguins</span>
 <a class="code-annotation-anchor" data-target-cell="annotated-cell-1" data-target-annotation="2" onclick="event.preventDefault();">2</a><span id="annotated-cell-1-3" class="code-annotation-target"><a href="#annotated-cell-1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> plotly.express <span class="im">as</span> px</span>
@@ -943,10 +955,11 @@ Tip
 </section>
 <section id="adjusting-the-chart-width" class="level2" data-number="8.3">
 <h2 data-number="8.3" class="anchored" data-anchor-id="adjusting-the-chart-width"><span class="header-section-number">8.3</span> Adjusting the chart width</h2>
-<p>Many streamlit components have a parameter called <code>use_container_width</code>.</p>
+<p>Many streamlit components have a parameter called <code>width</code>.</p>
 <p>We showed the impact of this parameter on static charts in the previous chapter.</p>
-<p>When set to <code>True</code> in something like <code>st.plotly_chart</code>, it ensures the output is rescaled to use the maximum available width of the screen.</p>
-<p>The parameter is set to <code>True</code> by default in newer versions of Streamlit - but you may wish to use ‘False’ in certain cases.</p>
+<p>In something like <code>st.plotly_chart</code>, setting <code>width="stretch"</code> ensures the output is rescaled to use the maximum available width of the screen.</p>
+<p>The parameter is set to <code>"stretch"</code> by default in newer versions of Streamlit, but you may wish to use <code>"content"</code> in certain cases. This uses only the width of the chart itself, such as the <code>width</code> set in the Plotly figure. You can also pass an integer to set a fixed width in pixels.</p>
+<p><br></p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -970,10 +983,11 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Depending on the width of the app window itself, the impact of this function is sometimes not very obvious; it may become more apparent in your own app compared to the example below.</p>
+<p>This parameter replaces <code>use_container_width</code>, which is now deprecated.</p>
 </div>
 </div>
-<div id="7cbb71bb" class="cell" data-execution_count="2">
+<p><br></p>
+<div id="3a34289a" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> palmerpenguins <span class="im">import</span> load_penguins</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> plotly.express <span class="im">as</span> px</span>
@@ -990,22 +1004,22 @@ Note
 <span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>       height<span class="op">=</span><span class="dv">400</span></span>
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>       )</span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>st.subheader(<span class="st">"use_container_width=False"</span>)</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>st.subheader(<span class="st">'width="content"'</span>)</span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>st.plotly_chart(fig, use_container_width <span class="op">=</span> <span class="va">False</span>, key<span class="op">=</span><span class="st">"plot_1"</span>)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>st.plotly_chart(fig, width<span class="op">=</span><span class="st">"content"</span>, key<span class="op">=</span><span class="st">"plot_1"</span>)</span>
 <span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>st.subheader(<span class="st">"use_container_width=True"</span>)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>st.subheader(<span class="st">'width="stretch"'</span>)</span>
 <span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>st.plotly_chart(fig, use_container_width <span class="op">=</span> <span class="va">True</span>, key<span class="op">=</span><span class="st">"plot_2"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>st.plotly_chart(fig, width<span class="op">=</span><span class="st">"stretch"</span>, key<span class="op">=</span><span class="st">"plot_2"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<iframe src="https://share.stlite.net/?embed=true#code=import%20micropip%0Aawait%20micropip.install%28%22setuptools%22%29%0Aawait%20micropip.install%28%22palmerpenguins%22%29%0Aawait%20micropip.install%28%22plotly%22%29%0Aimport%20streamlit%20as%20st%0Afrom%20palmerpenguins%20import%20load_penguins%0Afrom%20plotly%20import%20express%20as%20px%0A%0Apenguins%20%3D%20load_penguins%28%29%0A%0Afig%20%3D%20px.scatter%28penguins%2C%20x%3D%27bill_length_mm%27%2C%20y%3D%27bill_depth_mm%27%2C%20color%3D%22sex%22%2C%0Atitle%3Df%22Penguins%20Dataset%20-%20Bill%20Length%20%28mm%29%20vs%20Bill%20Depth%20%28mm%29%2C%20coloured%20by%20Sex%22%2C%0A%20%20%20%20%20%20%20width%3D300%2C%0A%20%20%20%20%20%20%20height%3D400%29%0A%0Ast.subheader%28%22use_container_width%3DFalse%22%29%0A%0Ast.plotly_chart%28fig%2C%20use_container_width%20%3D%20False%2C%20key%3D%22plot_1%22%29%0A%0Ast.subheader%28%22use_container_width%3DTrue%22%29%0A%0Ast.plotly_chart%28fig%2C%20use_container_width%20%3D%20True%2C%20key%3D%22plot_2%22%29
+<iframe src="https://share.stlite.net/?embed=true#code=import%20micropip%0Aawait%20micropip.install%28%22setuptools%22%29%0Aawait%20micropip.install%28%22palmerpenguins%22%29%0Aawait%20micropip.install%28%22plotly%22%29%0Aimport%20streamlit%20as%20st%0Afrom%20palmerpenguins%20import%20load_penguins%0Afrom%20plotly%20import%20express%20as%20px%0A%0Apenguins%20%3D%20load_penguins%28%29%0A%0Afig%20%3D%20px.scatter%28penguins%2C%20x%3D%27bill_length_mm%27%2C%20y%3D%27bill_depth_mm%27%2C%20color%3D%22sex%22%2C%0Atitle%3Df%22Penguins%20Dataset%20-%20Bill%20Length%20%28mm%29%20vs%20Bill%20Depth%20%28mm%29%2C%20coloured%20by%20Sex%22%2C%0A%20%20%20%20%20%20%20width%3D300%2C%0A%20%20%20%20%20%20%20height%3D400%29%0A%0Ast.subheader%28%27width%3D%22content%22%27%29%0A%0Ast.plotly_chart%28fig%2C%20width%3D%22content%22%2C%20key%3D%22plot_1%22%29%0A%0Ast.subheader%28%27width%3D%22stretch%22%27%29%0A%0Ast.plotly_chart%28fig%2C%20width%3D%22stretch%22%2C%20key%3D%22plot_2%22%29
 " class="stlite"></iframe>
 <p><br></p>
 </section>
 <section id="updating-a-chart-in-response-to-user-inputs" class="level2" data-number="8.4">
 <h2 data-number="8.4" class="anchored" data-anchor-id="updating-a-chart-in-response-to-user-inputs"><span class="header-section-number">8.4</span> Updating a chart in response to user inputs</h2>
 <p>While we haven’t gone into detail about user inputs yet, here is an example of a plotly chart updating based on the options a user is selecting.</p>
-<div id="ce8474d6" class="cell" data-execution_count="3">
+<div id="bb8ae9b7" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="annotated-cell-3"><pre class="sourceCode python code-annotation-code code-with-copy code-annotated"><code class="sourceCode python"><span id="annotated-cell-3-1"><a href="#annotated-cell-3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="annotated-cell-3-2"><a href="#annotated-cell-3-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> palmerpenguins <span class="im">import</span> load_penguins</span>
 <span id="annotated-cell-3-3"><a href="#annotated-cell-3-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> plotly <span class="im">import</span> express <span class="im">as</span> px</span>
