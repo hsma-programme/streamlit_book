@@ -21,16 +21,26 @@ if monthly_take_home > 0.0:
     housing_perc = housing_costs / monthly_take_home
 
     # Print the message to the user
-    st.write(f"Your monthly amount after housing, food and utility costs is £{remaining:.2f}.")
+    st.write(
+        f"Your monthly amount after housing, food and utility costs is £{remaining:.2f}."
+    )
 
-    st.write(f"Your housing costs represent {housing_perc*100:.1f}% of your monthly take home.")
+    st.write(
+        f"Your housing costs represent {housing_perc * 100:.1f}% of your monthly take home."
+    )
 
     if housing_perc > 0.5:
-        st.error("Your Housing Costs are much higher than the recommended maximum for your income.")
+        st.error(
+            "Your Housing Costs are much higher than the recommended maximum for your income."
+        )
     elif housing_perc > 0.33:
-        st.warning("Your Housing Costs are slightly higher than the recommended maximum for your income.")
+        st.warning(
+            "Your Housing Costs are slightly higher than the recommended maximum for your income."
+        )
     else:
-        st.success("Your housing costs are within the recommended limits for your income.")
+        st.success(
+            "Your housing costs are within the recommended limits for your income."
+        )
 
 else:
     st.write("Please enter your details")

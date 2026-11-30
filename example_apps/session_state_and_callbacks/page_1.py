@@ -8,7 +8,7 @@ st.number_input(
     max_value=100,
     value=None,
     key="your_number",
-    persist_state="session"
+    persist_state="session",
 )
 
 if st.session_state.the_final_answer is None:
