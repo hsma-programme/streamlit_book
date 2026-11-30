@@ -37,6 +37,8 @@ elif chosen_species == "Adelie":
 st.markdown("*All information from wikipedia*")
 """)
 
+species_options = ["Gentoo", "Chinstrap", "Adelie"]
+
 st.write(
     "We're going to try loading the `species_options` list in, which just contains the strings 'Gentoo', 'Adelie' and 'Chinstrap'."
 )
