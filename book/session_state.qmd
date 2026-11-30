@@ -1,5 +1,5 @@
 ---
-title: "Persisting data across pages and runs with session state"
+title: "Session state"
 filters:
   - whitphx/stlite
 ---
@@ -174,44 +174,14 @@ Try comparing the behaviour when moving between the different pages of the app. 
 
 ```{python}
 #| eval: false
-import streamlit as st
-
-if "the_final_answer" not in st.session_state:
-    st.session_state.the_final_answer = None
-
-pg = st.navigation([
-        st.Page("page_1.py", title="Start here!"),
-        st.Page("page_2.py", title="Now go here")
-     ])
-
-pg.run()
+{{< include ../example_apps/session_state_and_callbacks/app.py >}}
 ```
 
 ### `page_1.py`
 
 ```{python}
 #| eval: false
-import streamlit as st
-
-st.title("Session State Example")
-
-st.number_input(
-    "Pick a number between 1 and 100",
-    min_value=1,
-    max_value=100,
-    value=None,
-    key="your_number",
-    persist_state="session"
-)
-
-if st.session_state.the_final_answer is None:
-    "Enter a number and then go to the next page to calculate the final answer"
-else:
-    f"Your answer is {st.session_state.the_final_answer} - but what was the question?"
-
-st.divider()
-
-name_input = st.text_input("Enter Your Name")
+{{< include ../example_apps/session_state_and_callbacks/page_1.py >}}
 ```
 
 
@@ -219,26 +189,7 @@ name_input = st.text_input("Enter Your Name")
 
 ```{python}
 #| eval: false
-import streamlit as st
-
-your_number = st.session_state.get("your_number")
-
-if your_number is None:
-    st.write("Go back to the previous page and enter a number!")
-else:
-    st.write(f"I remember your number! It's {your_number}")
-
-    st.session_state.the_final_answer = your_number * 42
-    st.write("I've calculated the final answer and put it back on the first page...")
-
-st.divider()
-
-st.write("Your name? Let me look up what your name is.")
-
-try:
-    st.write(name_input)
-except:
-    st.write("I don't seem to remember your name...")
+{{< include ../example_apps/session_state_and_callbacks/page_2.py >}}
 ```
 
 :::{.callout-note}
