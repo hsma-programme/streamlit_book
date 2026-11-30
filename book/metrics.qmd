@@ -264,7 +264,7 @@ def style_metric_cards(
         if box_shadow
         else "box-shadow: none !important;"
     )
-    st.markdown(
+    st.html(
         f"""
         <style>
             div[data-testid="stMetric"],
@@ -277,8 +277,7 @@ def style_metric_cards(
                 {box_shadow_str}
             }}
         </style>
-        """,
-        unsafe_allow_html=True,
+        """
     )
 
 

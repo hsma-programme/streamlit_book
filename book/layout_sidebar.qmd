@@ -191,7 +191,7 @@ With custom CSS, we can make the sidebar expander button more obvious.
 #| eval: false
 import streamlit as st
 
-st.markdown(
+st.html(
   """
 <style>
     /* Expander */
@@ -200,8 +200,7 @@ st.markdown(
         font-size: 30px;
     }
 </style>
-  """,
-  unsafe_allow_html=True
+  """
 )
 
 with st.sidebar:
@@ -216,7 +215,7 @@ st.write("The button to expand or close the sidebar is bigger in this example")
 ```{stlite-python}
 import streamlit as st
 
-st.markdown(
+st.html(
   """
 <style>
     /* Expander */
@@ -225,8 +224,7 @@ st.markdown(
         font-size: 30px;
     }
 </style>
-  """,
-  unsafe_allow_html=True
+  """
 )
 
 with st.sidebar:
@@ -252,7 +250,7 @@ As the streamlit library evolves, the names of various elements on the page may 
 # Credit to Amy H in the PenCHORD team for this!
 # https://github.com/kailo-beewell/kailo_beewell_dashboard_package/blob/be249c515d5cfd7d168abf14f03927322b72322b/kailo_beewell_dashboard/css/style.css#L2
 
-st.markdown(
+st.html(
   """
 <style>
 /* Sidebar font color as default is to set non-selected to more transparent */
@@ -268,7 +266,6 @@ st.markdown(
     }
 
 </style>
-  """,
-  unsafe_allow_html=True
+  """
 )
 ```

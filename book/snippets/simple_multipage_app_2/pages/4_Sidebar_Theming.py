@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.markdown(
+st.html(
     """
 <style>
 /* Sidebar font color as default is to set non-selected to more transparent */
@@ -16,8 +16,7 @@ st.markdown(
     }
 
 </style>
-  """,
-    unsafe_allow_html=True,
+  """
 )
 
 

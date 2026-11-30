@@ -117,7 +117,7 @@ def make_wordcloud(text_input, **kwargs):
 
 # Setup styling with CSS
 
-st.markdown(
+st.html(
     """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@200&display=swap');
@@ -144,8 +144,7 @@ h1, h2, h3, h4 {
 }
 
 </style>
-""",
-    unsafe_allow_html=True,
+"""
 )
 
 st.title("L'hotel HSMA - Brand Performance")
