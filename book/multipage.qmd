@@ -25,10 +25,10 @@ Information prior to 2022 is likely to be from before Streamlit supported this n
 Let's first take a look at the multipage app itself and explore how a multipage app behaves.
 
 ```{=html}
-<iframe width="100%" height="400" src="https://penguin-trends-multipage-example-method-1.streamlit.app?embed=True" title="Quarto Components"></iframe>
+<iframe width="100%" height="400" src="https://hsma-penguin-multipage-method1.streamlit.app?embed=True" title="Quarto Components"></iframe>
 ```
 
-[Click here to load the sample app in a new tab](https://penguin-trends-multipage-example-method-1.streamlit.app)
+[Click here to load the sample app in a new tab](https://hsma-penguin-multipage-method1.streamlit.app)
 
 :::{.callout-tip}
 The key things to take away are that
@@ -115,7 +115,7 @@ pg.run()
 2. We can then create a dictionary where the keys (the values before the :) are strings representing what we want our subsection names to be. The values of the dictionary are lists containing the variables we defined above. For example, here section 1 will contain only the homepage, while sections 2 and 3 will contain 2 pages each.
 
 ```{=html}
-<iframe width="100%" height="400" src="https://penguin-trends-multipage-example-nested-sidebar.streamlit.app?embed=True" title="Quarto Components"></iframe>
+<iframe width="100%" height="400" src="https://penguin-trends-multipage-example-nested-sidebar.streamlit.app?embed=True" title="Multipage app method 1"></iframe>
 ```
 
 [Click here to load the sample app in a new tab](https://penguin-trends-multipage-example-nested-sidebar.streamlit.app)
@@ -137,10 +137,10 @@ We would start this app by running `streamlit run Homepage.py` when we have navi
 Let's look at an example multipage app with 5 pages.
 
 ```{=html}
-<iframe width="100%" height="400" src="https://penguin-trends-multipage-example-method-2.streamlit.app?embed=True" title="Quarto Components"></iframe>
+<iframe width="100%" height="400" src="https://hsma-penguin-multipage-method2.streamlit.app?embed=True" title="Multipage app method 2"></iframe>
 ```
 
-[Click here to load the sample app in a new tab](https://penguin-trends-multipage-example-method-2.streamlit.app)
+[Click here to load the sample app in a new tab](https://hsma-penguin-multipage-method2.streamlit.app)
 
 <br>
 

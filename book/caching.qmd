@@ -85,20 +85,20 @@ In this example, the performance improvement is very minor due to the small size
 ### Without caching
 
 ```{=html}
-<iframe width="100%" height="500" src="https://hsma-app-without-caching.streamlit.app/" title="Quarto Components"></iframe>
+<iframe width="100%" height="500" src="https://hsma-cache.streamlit.app/" title="Quarto Components"></iframe>
 ```
 
-[Click here to load the app in a new page](https://hsma-app-without-caching.streamlit.app/)
+[Click here to load the app in a new page](https://hsma-cache.streamlit.app/)
 
 <br>
 
 ### With caching
 
 ```{=html}
-<iframe width="100%" height="500" src="https://hsma-app-with-caching.streamlit.app/" title="Quarto Components"></iframe>
+<iframe width="100%" height="500" src="https://hsma-no-cache.streamlit.app/" title="Quarto Components"></iframe>
 ```
 
-[Click here to load the app in a new page](https://hsma-app-with-caching.streamlit.app/)
+[Click here to load the app in a new page](https://hsma-no-cache.streamlit.app/)
 
 <br>
 

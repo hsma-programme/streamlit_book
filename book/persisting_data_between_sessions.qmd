@@ -45,10 +45,10 @@ st-gsheets-connection
 
 This app shows an example of reading from a google sheet:
 
-<https://hsma-g-sheets-app-read.streamlit.app/>
+<https://hsma-gsheets-read.streamlit.app/>
 
 ```{=html}
-<iframe width="100%" height="500" src="https://hsma-g-sheets-app-read.streamlit.app/?embed=true" title="Reading from a public google sheet"></iframe>
+<iframe width="100%" height="500" src="https://hsma-gsheets-read.streamlit.app/?embed=true" title="Reading from a public google sheet"></iframe>
 ```
 
 Set the sheet's sharing to "Anyone with the link" as **Viewer**. Anyone with the link can see all the data, so treat the link like a password.
@@ -92,10 +92,10 @@ st.dataframe(df)
 
 To either read from a private sheet, or write to a public or private sheet, you will need to undertake some additional steps using the Google
 
-<https://hsma-g-sheets-app-write.streamlit.app/>
+<https://hsma-gsheets-write.streamlit.app/>
 
 ```{=html}
-<iframe width="100%" height="500" src="https://hsma-g-sheets-app-write.streamlit.app/?embed=true" title="Quarto Components"></iframe>
+<iframe width="100%" height="500" src="https://hsma-gsheets-write.streamlit.app/?embed=true" title="Quarto Components"></iframe>
 ```
 
 <br>
