@@ -30,7 +30,7 @@ Here is an example app.
 <iframe width="780" height="500" src="https://hsma-switch-page.streamlit.app?embed=true" title="Switch page"></iframe>
 ```
 
-[Click here to load the app in a new page](https://hsma-multipage-custom-navigation-buttons.streamlit.app/)
+[Click here to load the app in a new page](https://hsma-switch-page.streamlit.app/)
 
 In this app, we set up each page as follows...
 
