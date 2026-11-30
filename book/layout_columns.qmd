@@ -221,8 +221,7 @@ patients_seen_df = pd.DataFrame(
 
 st.plotly_chart(
   px.line(patients_seen_df, x='Week', y='Patients Seen', title="Total Patients Seen per Week"),
-  use_container_width=True
-  )
+)
 
 col4, col5 = st.columns([0.3, 0.7])
 
@@ -235,13 +234,16 @@ with col5:
 ```
 
 ```{stlite-python}
-import streamlit as st
 import micropip
 await micropip.install("plotly")
-await micropip.install("streamlit-extras")
-import plotly.express as px
+await micropip.install("streamlit-extras", deps=False)
+
+import importlib
+style = importlib.import_module("streamlit_extras.metric_cards")
+
+import streamlit as st
+from plotly import express as px
 import pandas as pd
-from streamlit_extras.metric_cards import style_metric_cards
 
 st.set_page_config(layout="wide")
 
@@ -257,7 +259,7 @@ col2.metric(label="Number of Patients Seen this Week - North", value=12, delta=-
 
 col3.metric(label="Number of Patients Seen this Year", value=1302)
 
-style_metric_cards(background_color="#6434eb", border_color= "#eb9234", border_size_px=3)
+style.style_metric_cards(background_color="#6434eb", border_color= "#eb9234", border_size_px=3)
 
 patients_seen_df = pd.DataFrame(
   {
@@ -268,8 +270,7 @@ patients_seen_df = pd.DataFrame(
 
 st.plotly_chart(
   px.line(patients_seen_df, x='Week', y='Patients Seen', title="Total Patients Seen per Week"),
-  use_container_width=True
-  )
+)
 
 col4, col5 = st.columns([0.3, 0.7])
 
