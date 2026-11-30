@@ -20,41 +20,27 @@ if st.button("String denoting what appears on the button"):
   st.switch_page("page_to_switch_to.py")
 ```
 
+<br>
 
 ## Example app using `st.switch_page`
 
 Here is an example app.
 
 ```{=html}
-<iframe width="780" height="500" src="https://hsma-multipage-custom-navigation-buttons.streamlit.app?embed=true" title="Session State and Callbacks App Example"></iframe>
+<iframe width="780" height="500" src="https://hsma-switch-page.streamlit.app?embed=true" title="Switch page"></iframe>
 ```
 
 [Click here to load the app in a new page](https://hsma-multipage-custom-navigation-buttons.streamlit.app/)
 
-In this app, we have a folder structure like so:
-
-![](assets/images/2024-09-30-14-52-45.png){.box}
-
-We then set up each page as follows...
+In this app, we set up each page as follows...
 
 <br>
 
 ### `app.py`
 
-*This is unchanged from our original multipage app*
-
 ```{python}
 #| eval: false
-
-import streamlit as st
-
-pg = st.navigation([
-        st.Page("home_page.py", title="Welcome!", icon=":material/add_circle:"),
-        st.Page("des_page.py", title="Run Simulation", icon=":material/laptop:")
-     ])
-
-pg.run()
-
+{{< include ../example_apps/page_switch/app.py >}}
 ```
 
 <br>
@@ -63,35 +49,14 @@ pg.run()
 
 ```{python}
 #| eval: false
-import streamlit as st
-
-st.title("Clinic Simulation App")
-
-st.write("Welcome to the clinic simulation app!")
-
-if st.button("Click here to head to the simulation page"):
-    st.switch_page("des_page.py")
-
+{{< include ../example_apps/page_switch/home_page.py >}}
 ```
 
 <br>
 
-### `des_page.py`
+### `second_page.py`
 
 ```{python}
 #| eval: false
-import streamlit as st
-import simpy
-import random
-import pandas as pd
-
-st.title("Simple One-Step DES")
-
-if st.button("Click here to return to the homepage"):
-    st.switch_page("home_page.py")
-
-patient_iat_slider = st.slider("What is the average length of time between patients arriving?",
-                               min_value=1, max_value=30, value=5)
-
-# Remaining code here...
+{{< include ../example_apps/page_switch/second_page.py >}}
 ```
