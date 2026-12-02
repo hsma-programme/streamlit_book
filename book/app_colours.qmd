@@ -142,28 +142,10 @@ Here is an example that makes everything more rounded:
 [theme]
 base="light"
 primaryColor="#005EB8"
+secondaryBackgroundColor="#E8EDEE"
 baseRadius="large"
 buttonRadius="full"
 ```
-
-<br>
-
-## Styling the sidebar separately
-
-The sidebar can have its own theme settings. Put them in a `[theme.sidebar]` section.
-
-```{toml}
-[theme]
-base="light"
-primaryColor="#005EB8"
-backgroundColor="#FFFFFF"
-
-[theme.sidebar]
-backgroundColor="#E8EDEE"
-secondaryBackgroundColor="#FFFFFF"
-```
-
-This is useful for giving navigation and input controls a different look to the main page.
 
 <br>
 
