@@ -822,8 +822,7 @@ cookieconsent.run({
   <li><a href="#app" id="toc-app" class="nav-link" data-scroll-target="#app"><span class="header-section-number">31.3.3</span> App</a></li>
   </ul></li>
   <li><a href="#more-theme-options" id="toc-more-theme-options" class="nav-link" data-scroll-target="#more-theme-options"><span class="header-section-number">31.4</span> More theme options</a></li>
-  <li><a href="#styling-the-sidebar-separately" id="toc-styling-the-sidebar-separately" class="nav-link" data-scroll-target="#styling-the-sidebar-separately"><span class="header-section-number">31.5</span> Styling the sidebar separately</a></li>
-  <li><a href="#light-and-dark-themes-together" id="toc-light-and-dark-themes-together" class="nav-link" data-scroll-target="#light-and-dark-themes-together"><span class="header-section-number">31.6</span> Light and dark themes together</a></li>
+  <li><a href="#light-and-dark-themes-together" id="toc-light-and-dark-themes-together" class="nav-link" data-scroll-target="#light-and-dark-themes-together"><span class="header-section-number">31.5</span> Light and dark themes together</a></li>
   </ul>
 </nav>
     </div>
@@ -911,7 +910,7 @@ secondaryBackgroundColor="#00e0ff"</code></pre>
 </section>
 <section id="app.py" class="level3" data-number="31.3.2">
 <h3 data-number="31.3.2" class="anchored" data-anchor-id="app.py"><span class="header-section-number">31.3.2</span> <code>app.py</code></h3>
-<div id="1b28486d" class="cell" data-execution_count="1">
+<div id="4a5f8b41" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> streamlit <span class="im">as</span> st</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>st.title(<span class="st">'Simple Calculator App'</span>)</span>
@@ -998,26 +997,13 @@ secondaryBackgroundColor="#00e0ff"</code></pre>
 <pre class="{toml}"><code>[theme]
 base="light"
 primaryColor="#005EB8"
+secondaryBackgroundColor="#E8EDEE"
 baseRadius="large"
 buttonRadius="full"</code></pre>
 <p><br></p>
 </section>
-<section id="styling-the-sidebar-separately" class="level2" data-number="31.5">
-<h2 data-number="31.5" class="anchored" data-anchor-id="styling-the-sidebar-separately"><span class="header-section-number">31.5</span> Styling the sidebar separately</h2>
-<p>The sidebar can have its own theme settings. Put them in a <code>[theme.sidebar]</code> section.</p>
-<pre class="{toml}"><code>[theme]
-base="light"
-primaryColor="#005EB8"
-backgroundColor="#FFFFFF"
-
-[theme.sidebar]
-backgroundColor="#E8EDEE"
-secondaryBackgroundColor="#FFFFFF"</code></pre>
-<p>This is useful for giving navigation and input controls a different look to the main page.</p>
-<p><br></p>
-</section>
-<section id="light-and-dark-themes-together" class="level2" data-number="31.6">
-<h2 data-number="31.6" class="anchored" data-anchor-id="light-and-dark-themes-together"><span class="header-section-number">31.6</span> Light and dark themes together</h2>
+<section id="light-and-dark-themes-together" class="level2" data-number="31.5">
+<h2 data-number="31.5" class="anchored" data-anchor-id="light-and-dark-themes-together"><span class="header-section-number">31.5</span> Light and dark themes together</h2>
 <p>Streamlit can offer both a light and a dark theme, and users can switch between them from the app’s settings menu.</p>
 <p>To do this, define the options in separate <code>[theme.light]</code> and <code>[theme.dark]</code> sections.</p>
 <pre class="{toml}"><code>[theme.light]
